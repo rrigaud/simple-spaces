@@ -357,36 +357,23 @@ async function closeSpaceTabs(windowId, targetSpaceId) {
   return withWindowLock(windowId, async () => {
     const tabs = await browser.tabs.query({ windowId });
     const spaceTabs = [];
-    let otherVisibleOrPinnedCount = 0;
 
     for (const tab of tabs) {
-      if (tab.pinned) {
-        otherVisibleOrPinnedCount += 1;
-        continue;
-      }
+      if (tab.pinned) continue;
       const tabSpaceId = await resolveTabSpace(tab, getWindowSpaceId(windowId));
       if (tabSpaceId === validTargetId) {
         spaceTabs.push(tab);
-      } else {
-        otherVisibleOrPinnedCount += 1;
       }
     }
 
     if (spaceTabs.length === 0) return;
 
     const activeSpaceId = getWindowSpaceId(windowId);
-    if (validTargetId === activeSpaceId && otherVisibleOrPinnedCount === 0) {
-      // Keep the window alive with one fresh tab in the active space.
+    if (validTargetId === activeSpaceId) {
+      // Reset the active space to one fresh tab so the window stays open
+      // and doesn't unexpectedly jump to another space or a pinned tab.
       const fresh = await createTabWithSpace({ windowId, active: true }, activeSpaceId);
       runtimeState.lastActiveTabByWindowSpace[`${windowId}:${activeSpaceId}`] = fresh.id;
-    } else if (validTargetId === activeSpaceId) {
-      // If active space has other spaces with tabs, reset active space to one fresh tab
-      // so the user isn't unexpectedly jumped elsewhere without pinned fallback.
-      const hasPinned = tabs.some((t) => t.pinned);
-      if (!hasPinned) {
-        const fresh = await createTabWithSpace({ windowId, active: true }, activeSpaceId);
-        runtimeState.lastActiveTabByWindowSpace[`${windowId}:${activeSpaceId}`] = fresh.id;
-      }
     }
 
     const idsToRemove = spaceTabs.map((t) => t.id);
@@ -883,8 +870,12 @@ browser.tabs.onUpdated.addListener(async (tabId, changeInfo, tab) => {
     await withWindowLock(tab.windowId, async () => {
       if (changeInfo.pinned) {
         await showTabsSafely([tabId]);
+        delete runtimeState.tabSpaces[tabId];
+        runtimeState.extensionMutedTabs.delete(tabId);
       } else {
-        await setTabSpace(tabId, getWindowSpaceId(tab.windowId));
+        const activeSpaceId = getWindowSpaceId(tab.windowId);
+        await setTabSpace(tabId, activeSpaceId);
+        await placeTabAfterSpaceTabs(tabId, tab.windowId, activeSpaceId);
       }
       await persistWindowState();
       await updateWindowAppearance(tab.windowId);
