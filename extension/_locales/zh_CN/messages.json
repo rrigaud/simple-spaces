@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "专为 Firefox 原生垂直标签页打造的轻量 Arc 风格工作区。"
+  },
+  "cmdOpenSwitcher": {
+    "message": "显示 / 隐藏工作区侧边栏"
+  },
+  "cmdSwitchSpace1": {
+    "message": "切换到工作区 1"
+  },
+  "cmdSwitchSpace2": {
+    "message": "切换到工作区 2"
+  },
+  "cmdSwitchSpace3": {
+    "message": "切换到工作区 3"
+  },
+  "cmdSwitchSpace4": {
+    "message": "切换到工作区 4"
+  },
+  "cmdNextSpace": {
+    "message": "切换到下一个工作区"
+  },
+  "cmdPrevSpace": {
+    "message": "切换到上一个工作区"
+  },
+  "spaceDefaultPerso": {
+    "message": "个人"
+  },
+  "spaceDefaultPro": {
+    "message": "工作"
+  },
+  "spaceDefaultFinance": {
+    "message": "财务"
+  },
+  "fallbackSpaceName": {
+    "message": "工作区"
+  },
+  "newSpaceDefaultName": {
+    "message": "新建工作区"
+  },
+  "colorSky": {
+    "message": "天蓝"
+  },
+  "colorIndigo": {
+    "message": "靛蓝"
+  },
+  "colorViolet": {
+    "message": "紫色"
+  },
+  "colorEmerald": {
+    "message": "翡翠绿"
+  },
+  "colorAmber": {
+    "message": "琥珀黄"
+  },
+  "colorCoral": {
+    "message": "珊瑚红"
+  },
+  "colorSlate": {
+    "message": "岩灰"
+  },
+  "iconPerso": {
+    "message": "主页"
+  },
+  "iconUser": {
+    "message": "账户"
+  },
+  "iconPro": {
+    "message": "工作"
+  },
+  "iconBank": {
+    "message": "银行"
+  },
+  "iconBudget": {
+    "message": "预算"
+  },
+  "iconSavings": {
+    "message": "储蓄"
+  },
+  "iconCard": {
+    "message": "银行卡"
+  },
+  "iconFinance": {
+    "message": "财务"
+  },
+  "iconProjects": {
+    "message": "项目"
+  },
+  "iconLayers": {
+    "message": "层级"
+  },
+  "iconTargets": {
+    "message": "目标"
+  },
+  "iconCode": {
+    "message": "代码"
+  },
+  "iconTerminal": {
+    "message": "终端"
+  },
+  "iconSearch": {
+    "message": "搜索"
+  },
+  "iconDocs": {
+    "message": "文档"
+  },
+  "iconLab": {
+    "message": "研发"
+  },
+  "iconShopping": {
+    "message": "购物"
+  },
+  "iconIdeas": {
+    "message": "灵感"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "在工作区中打开链接"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — 偏好设置"
+  },
+  "optionsSubtitle": {
+    "message": "自定义你的工作区、Lucide 图标、Firefox 柔和色调、身份容器以及常用网站。"
+  },
+  "statusSaved": {
+    "message": "已保存"
+  },
+  "statusSaving": {
+    "message": "正在保存…"
+  },
+  "statusEditing": {
+    "message": "正在修改…"
+  },
+  "optionsSpacesTitle": {
+    "message": "工作区"
+  },
+  "optionsAddBtn": {
+    "message": "+ 添加"
+  },
+  "optionsResetBtn": {
+    "message": "恢复默认设置"
+  },
+  "optionsGlobalAppearance": {
+    "message": "全局外观"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. 基本信息"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "工作区名称"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "例如：个人"
+  },
+  "optionsColorLabel": {
+    "message": "颜色"
+  },
+  "optionsCustomColorTitle": {
+    "message": "自定义颜色"
+  },
+  "optionsIconLabel": {
+    "message": "Lucide 图标"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Firefox 容器（可选）"
+  },
+  "optionsContainerDesc": {
+    "message": "隔离 Cookie 和登录会话（例如区分工作和个人的 Google/GitHub 账号）。"
+  },
+  "optionsContainerNone": {
+    "message": "无（标准配置文件）"
+  },
+  "optionsContainerOption": {
+    "message": "容器：$NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ 创建容器“$NAME$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "当前上下文中无法使用 Firefox 容器。"
+  },
+  "optionsContainerActiveNote": {
+    "message": "此工作区中的新建标签页和关联网站将在该容器中打开。"
+  },
+  "optionsSectionDomains": {
+    "message": "3. 关联网站（“始终在此打开”）"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "粘贴网址或域名（例如"
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "）：打开该网站的任何标签页都会自动归入此工作区。"
+  },
+  "optionsDomainPlaceholder": {
+    "message": "例如：github.com 或 https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "添加"
+  },
+  "optionsDomainInvalid": {
+    "message": "请输入有效的域名（例如 github.com）。"
+  },
+  "optionsEmptyDomains": {
+    "message": "此工作区暂未关联任何网站。"
+  },
+  "optionsReassignDomainTitle": {
+    "message": "将此网站移至其他工作区"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "移除 $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "删除此工作区"
+  },
+  "optionsTipsHeading": {
+    "message": "Firefox 使用技巧"
+  },
+  "tip2Bold": {
+    "message": "原生垂直标签页："
+  },
+  "tip2Text": {
+    "message": "在 设置 → 常规 → 浏览器布局 中启用，即可自动隐藏顶部水平标签栏。"
+  },
+  "tip3Bold": {
+    "message": "快捷操作："
+  },
+  "tip3Text": {
+    "message": "在工作区侧边栏中，按住 Shift 并点击工作区可移动当前标签页，中键点击可新建标签页，也可右键点击标签页或网页链接。"
+  },
+  "tip4Bold": {
+    "message": "键盘快捷键："
+  },
+  "tip4Middle": {
+    "message": "至"
+  },
+  "tip4And": {
+    "message": "以及"
+  },
+  "tip4Custom": {
+    "message": "（可在"
+  },
+  "tip4Close": {
+    "message": "中自定义）。"
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "始终在 $SPACE$ 中打开“$DOMAIN$”",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "视频"
+  },
+  "iconFilm": {
+    "message": "影视"
+  },
+  "iconMusic": {
+    "message": "音乐"
+  },
+  "iconGaming": {
+    "message": "游戏"
+  },
+  "iconStudy": {
+    "message": "学习"
+  },
+  "iconTravel": {
+    "message": "旅行"
+  },
+  "iconHealth": {
+    "message": "健康"
+  },
+  "iconDesign": {
+    "message": "设计"
+  },
+  "iconNews": {
+    "message": "新闻"
+  },
+  "iconSecurity": {
+    "message": "安全"
+  },
+  "iconSocial": {
+    "message": "社交"
+  },
+  "iconChill": {
+    "message": "休闲"
+  },
+  "iconSport": {
+    "message": "运动"
+  },
+  "iconFood": {
+    "message": "美食"
+  },
+  "iconPhoto": {
+    "message": "摄影"
+  },
+  "iconKeys": {
+    "message": "密码"
+  },
+  "iconMonitor": {
+    "message": "显示器"
+  },
+  "iconLaptop": {
+    "message": "笔记本"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "自定义工作区"
+  },
+  "sidebarSpacesAria": {
+    "message": "工作区"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "点击：打开 $SPACE$ • Shift+点击：将当前标签页移至此处",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "左侧窄边栏（userChrome.css — 推荐）"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefox 默认会限制扩展侧边栏的最小宽度并显示顶部标题栏。只需配置一次以下代码，即可在原生标签页左侧获得 44px 的极窄工作区栏："
+  },
+  "optionsUserChromeStep1a": {
+    "message": "打开"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "并将"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "设为"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "打开"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ 配置文件夹 → 打开文件夹。"
+  },
+  "optionsUserChromeStep3a": {
+    "message": "新建文件夹"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "并将下方 CSS 粘贴到文件中："
+  },
+  "optionsUserChromeStep4": {
+    "message": "重启 Firefox。"
+  },
+  "optionsCopyCssBtn": {
+    "message": "复制 CSS"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ 已复制"
+  },
+  "spaceDefaultShopping": {
+    "message": "购物"
+  },
+  "spaceDefaultLeisure": {
+    "message": "休闲"
+  },
+  "iconBanknote": {
+    "message": "纸币"
+  },
+  "iconDollar": {
+    "message": "美元"
+  },
+  "iconCoins": {
+    "message": "硬币"
+  },
+  "iconBitcoin": {
+    "message": "比特币"
+  },
+  "colorRed": {
+    "message": "红色"
+  },
+  "colorYellow": {
+    "message": "黄色"
+  },
+  "colorOrange": {
+    "message": "橙色"
+  },
+  "sidebarCompactHint": {
+    "message": "启用 44px 极窄边栏 →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "重要：要完成安装并在左侧启用 44px 极窄工作区栏，请按以下步骤配置一次。"
+  },
+  "cmdSwitchSpace5": {
+    "message": "切换到空间 5"
+  },
+  "menuSpaceNewTab": {
+    "message": "在 $SPACE$ 中新建标签页",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "关闭 $SPACE$ 中的 $COUNT$ 个标签页",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "自定义空间..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "再次点击以确认"
+  },
+  "optionsExportBtn": {
+    "message": "导出 JSON"
+  },
+  "optionsImportBtn": {
+    "message": "导入 JSON"
+  },
+  "statusExported": {
+    "message": "已导出"
+  },
+  "statusImported": {
+    "message": "已导入"
+  },
+  "statusImportError": {
+    "message": "无效的 JSON 文件"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "静音 $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "取消静音 $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "动态柔和色调"
+  },
+  "tintModeNone": {
+    "message": "无色调"
+  },
+  "tintModeSubtle": {
+    "message": "柔和色调"
+  },
+  "tintModeStrong": {
+    "message": "浓郁色调"
+  },
+  "optionsLabelLabel": {
+    "message": "空间标签显示"
+  },
+  "labelModeNone": {
+    "message": "无标签"
+  },
+  "labelModeDynamic": {
+    "message": "动态标签"
+  },
+  "labelModeAll": {
+    "message": "显示标签"
+  },
+  "optionsBadgeLabel": {
+    "message": "标签页计数显示"
+  },
+  "badgeModeNone": {
+    "message": "无计数"
+  },
+  "badgeModeDynamic": {
+    "message": "动态计数"
+  },
+  "badgeModeAll": {
+    "message": "显示计数"
+  }
+}

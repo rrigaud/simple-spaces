@@ -1,0 +1,14 @@
+{
+  "name": "simple-spaces",
+  "version": "0.3.0",
+  "description": "Extension Firefox Simple Spaces",
+  "private": true,
+  "scripts": {
+    "dev": "web-ext run --source-dir=./extension --firefox=/Applications/Firefox.app/Contents/MacOS/firefox --firefox-profile=./.dev-profile --profile-create-if-missing --keep-profile-changes --pref=toolkit.legacyUserProfileCustomizations.stylesheets=true",
+    "build": "web-ext build --source-dir=./extension --artifacts-dir=./dist --overwrite-dest --ignore-files='**/.DS_Store'",
+    "lint": "web-ext lint --source-dir=./extension --ignore-files='**/.DS_Store'"
+  },
+  "devDependencies": {
+    "web-ext": ">=7.0.0"
+  }
+}

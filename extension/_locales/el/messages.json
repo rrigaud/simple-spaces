@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Ελαφριοί χώροι εργασίας σε στυλ Arc για τις εγγενείς κάθετες καρτέλες του Firefox."
+  },
+  "cmdOpenSwitcher": {
+    "message": "Εμφάνιση / απόκρυψη πλευρικής γραμμής χώρων"
+  },
+  "cmdSwitchSpace1": {
+    "message": "Μετάβαση στον χώρο 1"
+  },
+  "cmdSwitchSpace2": {
+    "message": "Μετάβαση στον χώρο 2"
+  },
+  "cmdSwitchSpace3": {
+    "message": "Μετάβαση στον χώρο 3"
+  },
+  "cmdSwitchSpace4": {
+    "message": "Μετάβαση στον χώρο 4"
+  },
+  "cmdNextSpace": {
+    "message": "Μετάβαση στον επόμενο χώρο"
+  },
+  "cmdPrevSpace": {
+    "message": "Μετάβαση στον προηγούμενο χώρο"
+  },
+  "spaceDefaultPerso": {
+    "message": "ΠΡΟΣΩΠΙΚΑ"
+  },
+  "spaceDefaultPro": {
+    "message": "ΕΠΑΓΓΕΛΜΑΤΙΚΑ"
+  },
+  "spaceDefaultFinance": {
+    "message": "ΟΙΚΟΝΟΜΙΚΑ"
+  },
+  "fallbackSpaceName": {
+    "message": "ΧΩΡΟΣ"
+  },
+  "newSpaceDefaultName": {
+    "message": "ΝΕΟΣ ΧΩΡΟΣ"
+  },
+  "colorSky": {
+    "message": "Γαλάζιο"
+  },
+  "colorIndigo": {
+    "message": "Λουλακί"
+  },
+  "colorViolet": {
+    "message": "Μωβ"
+  },
+  "colorEmerald": {
+    "message": "Σμαραγδί"
+  },
+  "colorAmber": {
+    "message": "Κεχριμπαρί"
+  },
+  "colorCoral": {
+    "message": "Κοραλλί"
+  },
+  "colorSlate": {
+    "message": "Σχιστόλιθος"
+  },
+  "iconPerso": {
+    "message": "Αρχική"
+  },
+  "iconUser": {
+    "message": "Λογαριασμός"
+  },
+  "iconPro": {
+    "message": "Εργασία"
+  },
+  "iconBank": {
+    "message": "Τράπεζα"
+  },
+  "iconBudget": {
+    "message": "Προϋπολ."
+  },
+  "iconSavings": {
+    "message": "Αποταμ."
+  },
+  "iconCard": {
+    "message": "Κάρτα"
+  },
+  "iconFinance": {
+    "message": "Οικονομικά"
+  },
+  "iconProjects": {
+    "message": "Έργα"
+  },
+  "iconLayers": {
+    "message": "Επίπεδα"
+  },
+  "iconTargets": {
+    "message": "Στόχοι"
+  },
+  "iconCode": {
+    "message": "Κώδικας"
+  },
+  "iconTerminal": {
+    "message": "Τερματικό"
+  },
+  "iconSearch": {
+    "message": "Αναζήτηση"
+  },
+  "iconDocs": {
+    "message": "Έγγραφα"
+  },
+  "iconLab": {
+    "message": "Έρευνα"
+  },
+  "iconShopping": {
+    "message": "Αγορές"
+  },
+  "iconIdeas": {
+    "message": "Ιδέες"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "Άνοιγμα συνδέσμου στον χώρο"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — Προτιμήσεις"
+  },
+  "optionsSubtitle": {
+    "message": "Προσαρμόστε χώρους, εικονίδια Lucide, απόχρωση Firefox, θεματικές καρτέλες και αγαπημένους ιστότοπους."
+  },
+  "statusSaved": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "statusSaving": {
+    "message": "Αποθήκευση…"
+  },
+  "statusEditing": {
+    "message": "Επεξεργασία…"
+  },
+  "optionsSpacesTitle": {
+    "message": "Χώροι"
+  },
+  "optionsAddBtn": {
+    "message": "+ Προσθήκη"
+  },
+  "optionsResetBtn": {
+    "message": "Επαναφορά προεπιλογών"
+  },
+  "optionsGlobalAppearance": {
+    "message": "Καθολική εμφάνιση"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. Ταυτότητα"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "Όνομα χώρου"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "π.χ. ΠΡΟΣΩΠΙΚΑ"
+  },
+  "optionsColorLabel": {
+    "message": "Χρώμα"
+  },
+  "optionsCustomColorTitle": {
+    "message": "Προσαρμοσμένο χρώμα"
+  },
+  "optionsIconLabel": {
+    "message": "Εικονίδιο Lucide"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Θεματική καρτέλα Firefox (προαιρετικό)"
+  },
+  "optionsContainerDesc": {
+    "message": "Απομονώνει cookies και συνεδρίες (π.χ. ξεχωριστοί λογαριασμοί Google/GitHub για Εργασία και Προσωπικά)."
+  },
+  "optionsContainerNone": {
+    "message": "Καμία (τυπικό προφίλ)"
+  },
+  "optionsContainerOption": {
+    "message": "Θεματική καρτέλα: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ Δημιουργία θεματικής καρτέλας «$NAME$»",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "Οι θεματικές καρτέλες Firefox δεν είναι διαθέσιμες σε αυτό το περιβάλλον."
+  },
+  "optionsContainerActiveNote": {
+    "message": "Οι νέες καρτέλες και οι συσχετισμένοι ιστότοποι αυτού του χώρου θα ανοίγουν σε αυτή τη θεματική καρτέλα."
+  },
+  "optionsSectionDomains": {
+    "message": "3. Συσχετισμένοι ιστότοποι («Άνοιγμα πάντα εδώ»)"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "Επικολλήστε μια διεύθυνση URL ή τομέα (π.χ."
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "): κάθε καρτέλα που ανοίγει σε αυτόν τον ιστότοπο θα μετακινείται σε αυτόν τον χώρο."
+  },
+  "optionsDomainPlaceholder": {
+    "message": "π.χ. github.com ή https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "Προσθήκη"
+  },
+  "optionsDomainInvalid": {
+    "message": "Εισαγάγετε ένα έγκυρο όνομα τομέα (π.χ. github.com)."
+  },
+  "optionsEmptyDomains": {
+    "message": "Δεν υπάρχουν ακόμη συσχετισμένοι ιστότοποι σε αυτόν τον χώρο."
+  },
+  "optionsReassignDomainTitle": {
+    "message": "Μετακίνηση ιστότοπου σε άλλον χώρο"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "Αφαίρεση του $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "Διαγραφή αυτού του χώρου"
+  },
+  "optionsTipsHeading": {
+    "message": "Συμβουλές Firefox"
+  },
+  "tip2Bold": {
+    "message": "Εγγενείς κάθετες καρτέλες:"
+  },
+  "tip2Text": {
+    "message": "ενεργοποιήστε τες από Ρυθμίσεις → Γενικά → Διάταξη προγράμματος περιήγησης για αυτόματη απόκρυψη της οριζόντιας γραμμής."
+  },
+  "tip3Bold": {
+    "message": "Γρήγορες ενέργειες:"
+  },
+  "tip3Text": {
+    "message": "στη γραμμή χώρων, Shift + κλικ μετακινεί την ενεργή καρτέλα, μεσαίο κλικ ανοίγει νέα καρτέλα, ή δεξί κλικ σε καρτέλα ή σύνδεσμο."
+  },
+  "tip4Bold": {
+    "message": "Συντομεύσεις πληκτρολογίου:"
+  },
+  "tip4Middle": {
+    "message": "έως"
+  },
+  "tip4And": {
+    "message": "και"
+  },
+  "tip4Custom": {
+    "message": "(προσαρμόσιμες στο"
+  },
+  "tip4Close": {
+    "message": ")."
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "Άνοιγμα του «$DOMAIN$» πάντα στο $SPACE$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "Streaming"
+  },
+  "iconFilm": {
+    "message": "Ταινίες"
+  },
+  "iconMusic": {
+    "message": "Μουσική"
+  },
+  "iconGaming": {
+    "message": "Παιχνίδια"
+  },
+  "iconStudy": {
+    "message": "Σπουδές"
+  },
+  "iconTravel": {
+    "message": "Ταξίδια"
+  },
+  "iconHealth": {
+    "message": "Υγεία"
+  },
+  "iconDesign": {
+    "message": "Σχέδιο"
+  },
+  "iconNews": {
+    "message": "Ειδήσεις"
+  },
+  "iconSecurity": {
+    "message": "Ασφάλεια"
+  },
+  "iconSocial": {
+    "message": "Social"
+  },
+  "iconChill": {
+    "message": "Διάλειμμα"
+  },
+  "iconSport": {
+    "message": "Άθληση"
+  },
+  "iconFood": {
+    "message": "Κουζίνα"
+  },
+  "iconPhoto": {
+    "message": "Φωτό"
+  },
+  "iconKeys": {
+    "message": "Κωδικοί"
+  },
+  "iconMonitor": {
+    "message": "Οθόνη"
+  },
+  "iconLaptop": {
+    "message": "Laptop"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "Προσαρμογή χώρων"
+  },
+  "sidebarSpacesAria": {
+    "message": "Χώροι"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "Κλικ: άνοιγμα $SPACE$ • Shift+κλικ: μετακίνηση ενεργής καρτέλας εδώ",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "Λεπτή αριστερή γραμμή (userChrome.css — Προτείνεται)"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Ο Firefox επιβάλλει ελάχιστο πλάτος και κεφαλίδα στις πλευρικές γραμμές επεκτάσεων. Εφαρμόστε αυτό το απόσπασμα μία φορά για τη λεπτή γραμμή 44px αριστερά από τις εγγενείς καρτέλες:"
+  },
+  "optionsUserChromeStep1a": {
+    "message": "Ανοίξτε το"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "και ορίστε το"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "σε"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "Ανοίξτε το"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ Φάκελος προφίλ → Άνοιγμα φακέλου."
+  },
+  "optionsUserChromeStep3a": {
+    "message": "Δημιουργήστε έναν φάκελο"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "και επικολλήστε τον παρακάτω κώδικα στο"
+  },
+  "optionsUserChromeStep4": {
+    "message": "Επανεκκινήστε τον Firefox."
+  },
+  "optionsCopyCssBtn": {
+    "message": "Αντιγραφή CSS"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ Αντιγράφηκε!"
+  },
+  "spaceDefaultShopping": {
+    "message": "ΑΓΟΡΕΣ"
+  },
+  "spaceDefaultLeisure": {
+    "message": "ΨΥΧΑΓΩΓΙΑ"
+  },
+  "iconBanknote": {
+    "message": "Χαρτονόμ."
+  },
+  "iconDollar": {
+    "message": "Δολάριο"
+  },
+  "iconCoins": {
+    "message": "Κέρματα"
+  },
+  "iconBitcoin": {
+    "message": "Bitcoin"
+  },
+  "colorRed": {
+    "message": "Κόκκινο"
+  },
+  "colorYellow": {
+    "message": "Κίτρινο"
+  },
+  "colorOrange": {
+    "message": "Πορτοκαλί"
+  },
+  "sidebarCompactHint": {
+    "message": "Ενεργοποίηση λεπτής γραμμής 44 px →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "Σημαντικό: για να ολοκληρώσετε τη ρύθμιση και να έχετε τη λεπτή γραμμή 44px αριστερά, εφαρμόστε αυτόν τον κώδικα μία φορά."
+  },
+  "cmdSwitchSpace5": {
+    "message": "Μετάβαση στον χώρο 5"
+  },
+  "menuSpaceNewTab": {
+    "message": "Νέα καρτέλα στο $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "Κλείσιμο $COUNT$ καρτελών στο $SPACE$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "Προσαρμογή χώρων..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "Κλικ ξανά για επιβεβαίωση"
+  },
+  "optionsExportBtn": {
+    "message": "Εξαγωγή JSON"
+  },
+  "optionsImportBtn": {
+    "message": "Εισαγωγή JSON"
+  },
+  "statusExported": {
+    "message": "Εξήχθη"
+  },
+  "statusImported": {
+    "message": "Εισήχθη"
+  },
+  "statusImportError": {
+    "message": "Μη έγκυρο αρχείο JSON"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "Σίγαση $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "Κατάργηση σίγασης $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "Δυναμική απαλή απόχρωση"
+  },
+  "tintModeNone": {
+    "message": "Χωρίς απόχρωση"
+  },
+  "tintModeSubtle": {
+    "message": "Διακριτική απόχρωση"
+  },
+  "tintModeStrong": {
+    "message": "Έντονη απόχρωση"
+  },
+  "optionsLabelLabel": {
+    "message": "Εμφάνιση ετικέτας χώρου"
+  },
+  "labelModeNone": {
+    "message": "Χωρίς ετικέτα"
+  },
+  "labelModeDynamic": {
+    "message": "Δυναμική ετικέτα"
+  },
+  "labelModeAll": {
+    "message": "Ετικέτα"
+  },
+  "optionsBadgeLabel": {
+    "message": "Εμφάνιση μετρητή καρτελών"
+  },
+  "badgeModeNone": {
+    "message": "Χωρίς μετρητή"
+  },
+  "badgeModeDynamic": {
+    "message": "Δυναμικός μετρητής"
+  },
+  "badgeModeAll": {
+    "message": "Μετρητής"
+  }
+}

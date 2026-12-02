@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="optionsPageTitle">Simple Spaces — Preferences</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <div>
+        <h1 data-i18n="extensionName">Simple Spaces</h1>
+        <p class="subtitle" data-i18n="optionsSubtitle">Customize your spaces, Lucide icons, Firefox tint, containers, and favorite sites.</p>
+      </div>
+      <span id="saveStatus" class="save-status" data-i18n="statusSaved">Saved</span>
+    </header>
+
+    <!-- Bloc horizontal pleine largeur : Apparence globale -->
+    <section class="appearance-card">
+      <h2 data-i18n="optionsGlobalAppearance">Global appearance</h2>
+
+      <div class="appearance-rows">
+        <div class="appearance-row">
+          <span class="appearance-label" data-i18n="optionsTintLabel">Dynamic soft tint</span>
+          <div id="softThemeModeGroup" class="segmented-group" role="radiogroup" data-i18n-aria-label="optionsTintLabel" aria-label="Dynamic soft tint">
+            <button type="button" class="segmented-btn" data-value="none" data-i18n="tintModeNone">No tint</button>
+            <button type="button" class="segmented-btn" data-value="subtle" data-i18n="tintModeSubtle">Subtle tint</button>
+            <button type="button" class="segmented-btn" data-value="strong" data-i18n="tintModeStrong">Rich tint</button>
+          </div>
+        </div>
+
+        <div class="appearance-row">
+          <span class="appearance-label" data-i18n="optionsLabelLabel">Space label display</span>
+          <div id="sidebarModeGroup" class="segmented-group" role="radiogroup" data-i18n-aria-label="optionsLabelLabel" aria-label="Space label display">
+            <button type="button" class="segmented-btn" data-value="icons" data-i18n="labelModeNone">No label</button>
+            <button type="button" class="segmented-btn" data-value="accordion" data-i18n="labelModeDynamic">Dynamic label</button>
+            <button type="button" class="segmented-btn" data-value="labels" data-i18n="labelModeAll">Label</button>
+          </div>
+        </div>
+
+        <div class="appearance-row">
+          <span class="appearance-label" data-i18n="optionsBadgeLabel">Tab counter display</span>
+          <div id="badgeModeGroup" class="segmented-group" role="radiogroup" data-i18n-aria-label="optionsBadgeLabel" aria-label="Tab counter display">
+            <button type="button" class="segmented-btn" data-value="none" data-i18n="badgeModeNone">No counter</button>
+            <button type="button" class="segmented-btn" data-value="active" data-i18n="badgeModeDynamic">Dynamic counter</button>
+            <button type="button" class="segmented-btn" data-value="all" data-i18n="badgeModeAll">Counter</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloc divisé en 2 : Espaces à gauche, Détail de l'espace à droite -->
+    <div class="layout">
+      <aside class="sidebar-card">
+        <div class="card-header">
+          <h2 data-i18n="optionsSpacesTitle">Spaces</h2>
+          <button id="addSpaceBtn" class="btn-primary" type="button" data-i18n="optionsAddBtn">+ Add</button>
+        </div>
+        <div id="spacesList" class="spaces-list"></div>
+        <div class="card-footer">
+          <div class="backup-actions">
+            <button id="exportBtn" class="btn-secondary btn-compact" type="button" data-i18n="optionsExportBtn">Export JSON</button>
+            <button id="importBtn" class="btn-secondary btn-compact" type="button" data-i18n="optionsImportBtn">Import JSON</button>
+            <input id="importFileInput" type="file" accept="application/json,.json" hidden>
+          </div>
+          <button id="resetBtn" class="btn-ghost" type="button" data-i18n="optionsResetBtn">Reset to defaults</button>
+        </div>
+      </aside>
+
+      <main class="editor-card">
+        <section class="editor-section editor-section-first">
+          <h3 class="section-title" data-i18n="optionsSectionIdentity">1. Identity</h3>
+          <div class="field">
+            <label for="spaceNameInput" data-i18n="optionsSpaceNameLabel">Space name</label>
+            <input id="spaceNameInput" class="text-input" type="text" maxlength="32" data-i18n-placeholder="optionsSpaceNamePlaceholder" placeholder="e.g. PERSONAL">
+          </div>
+
+          <div class="field">
+            <label data-i18n="optionsColorLabel">Color</label>
+            <div id="colorRow" class="color-row"></div>
+          </div>
+
+          <div class="field">
+            <label data-i18n="optionsIconLabel">Lucide icon</label>
+            <div id="iconGrid" class="icon-grid"></div>
+          </div>
+        </section>
+
+        <section class="editor-section">
+          <h3 class="section-title" data-i18n="optionsSectionContainer">2. Firefox Container (optional)</h3>
+          <p class="section-hint" data-i18n="optionsContainerDesc">Isolate cookies and sessions (e.g., separate Google/GitHub accounts for Work and Personal).</p>
+          <div class="container-row">
+            <select id="containerSelect" class="select-input"></select>
+            <button id="createContainerBtn" class="btn-secondary" type="button"></button>
+          </div>
+          <p id="containerHint" class="micro-note hidden"></p>
+        </section>
+
+        <section class="editor-section">
+          <h3 class="section-title" data-i18n="optionsSectionDomains">3. Associated sites ("Always open here")</h3>
+          <p class="section-hint">
+            <span data-i18n="optionsDomainsDescPrefix">Paste a URL or domain (e.g.</span>
+            <code>github.com</code><span data-i18n="optionsDomainsDescSuffix">): any tab opened on this site will move to this space.</span>
+          </p>
+          <form id="domainForm" class="domain-form">
+            <input id="domainInput" class="text-input domain-input" type="text" data-i18n-placeholder="optionsDomainPlaceholder" placeholder="e.g. github.com or https://figma.com/...">
+            <button class="btn-primary" type="submit" data-i18n="optionsDomainAddBtn">Add</button>
+          </form>
+          <p id="domainError" class="error-text hidden"></p>
+          <div id="spaceDomainsList" class="domains-list"></div>
+        </section>
+
+        <div class="editor-actions">
+          <button id="deleteSpaceBtn" class="btn-danger" type="button" data-i18n="optionsDeleteSpaceBtn">Delete this space</button>
+        </div>
+      </main>
+    </div>
+
+    <!-- Bloc CSS avec bandeau important -->
+    <section id="userchrome" class="userchrome-card">
+      <div class="important-banner" data-i18n="optionsUserChromeBanner">
+        Important: to finish setup and get the 44px slim bar on the left, apply this snippet once.
+      </div>
+      <div class="userchrome-header">
+        <h2 data-i18n="optionsUserChromeTitle">Thin left sidebar (userChrome.css — Recommended)</h2>
+        <button id="copyCssBtn" class="btn-primary" type="button" data-i18n="optionsCopyCssBtn">Copy CSS</button>
+      </div>
+      <p class="section-hint" data-i18n="optionsUserChromeDesc">Firefox restricts sidebar panels to a minimum width and adds a header by default. Apply this snippet once to get the 44px rail on the left of native tabs:</p>
+      <ol class="setup-steps">
+        <li>
+          <span data-i18n="optionsUserChromeStep1a">Open</span>
+          <code>about:config</code>
+          <span data-i18n="optionsUserChromeStep1b">and set</span>
+          <code>toolkit.legacyUserProfileCustomizations.stylesheets</code>
+          <span data-i18n="optionsUserChromeStep1c">to</span>
+          <code>true</code>.
+        </li>
+        <li>
+          <span data-i18n="optionsUserChromeStep2a">Open</span>
+          <code>about:support</code>
+          <span data-i18n="optionsUserChromeStep2b">→ Profile Folder → Open Folder.</span>
+        </li>
+        <li>
+          <span data-i18n="optionsUserChromeStep3a">Create a</span>
+          <code>chrome</code>
+          <span data-i18n="optionsUserChromeStep3b">folder and paste the CSS below into</span>
+          <code>userChrome.css</code>.
+        </li>
+        <li data-i18n="optionsUserChromeStep4">Restart Firefox.</li>
+      </ol>
+      <pre id="userChromeCode" class="code-block"></pre>
+    </section>
+
+    <!-- Astuces -->
+    <section class="tips-card">
+      <h2 data-i18n="optionsTipsHeading">Firefox tips</h2>
+      <ul>
+        <li><strong data-i18n="tip2Bold">Native vertical tabs:</strong> <span data-i18n="tip2Text">enable them in Settings → General → Browser Layout to automatically hide the horizontal tab bar.</span></li>
+        <li><strong data-i18n="tip3Bold">Quick actions:</strong> <span data-i18n="tip3Text">in the workspace sidebar, Shift + click a space to move the active tab there, middle-click to open a new tab, or right-click a tab or web link.</span></li>
+        <li>
+          <strong data-i18n="tip4Bold">Keyboard shortcuts:</strong>
+          <code>Alt+1</code> <span data-i18n="tip4Middle">to</span> <code>Alt+5</code>, <code>Alt+Shift+← / →</code>, <span data-i18n="tip4And">and</span> <code>Alt+Shift+S</code>
+          <span data-i18n="tip4Custom">(customizable in</span> <code>about:addons</code><span data-i18n="tip4Close">).</span>
+        </li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="shared/i18n.js"></script>
+  <script src="shared/icons.js"></script>
+  <script src="shared/domains.js"></script>
+  <script src="shared/store.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

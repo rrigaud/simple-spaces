@@ -1,0 +1,108 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_extensionName__",
+  "version": "0.3.0",
+  "description": "__MSG_extensionDescription__",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "simple-spaces@local.dev",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": [
+    "tabs",
+    "tabHide",
+    "storage",
+    "sessions",
+    "menus",
+    "theme",
+    "contextualIdentities",
+    "cookies"
+  ],
+  "background": {
+    "scripts": [
+      "shared/i18n.js",
+      "shared/icons.js",
+      "shared/domains.js",
+      "shared/theme.js",
+      "shared/store.js",
+      "background.js"
+    ]
+  },
+  "sidebar_action": {
+    "default_title": "__MSG_extensionName__",
+    "default_panel": "sidebar.html",
+    "default_icon": {
+      "32": "icons/icon.svg",
+      "48": "icons/icon.svg"
+    },
+    "open_at_install": true
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "_execute_sidebar_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Alt+Shift+S"
+      },
+      "description": "__MSG_cmdOpenSwitcher__"
+    },
+    "switch-space-1": {
+      "suggested_key": {
+        "default": "Alt+1",
+        "mac": "Alt+1"
+      },
+      "description": "__MSG_cmdSwitchSpace1__"
+    },
+    "switch-space-2": {
+      "suggested_key": {
+        "default": "Alt+2",
+        "mac": "Alt+2"
+      },
+      "description": "__MSG_cmdSwitchSpace2__"
+    },
+    "switch-space-3": {
+      "suggested_key": {
+        "default": "Alt+3",
+        "mac": "Alt+3"
+      },
+      "description": "__MSG_cmdSwitchSpace3__"
+    },
+    "switch-space-4": {
+      "suggested_key": {
+        "default": "Alt+4",
+        "mac": "Alt+4"
+      },
+      "description": "__MSG_cmdSwitchSpace4__"
+    },
+    "switch-space-5": {
+      "suggested_key": {
+        "default": "Alt+5",
+        "mac": "Alt+5"
+      },
+      "description": "__MSG_cmdSwitchSpace5__"
+    },
+    "next-space": {
+      "suggested_key": {
+        "default": "Alt+Shift+Right",
+        "mac": "Alt+Shift+Right"
+      },
+      "description": "__MSG_cmdNextSpace__"
+    },
+    "prev-space": {
+      "suggested_key": {
+        "default": "Alt+Shift+Left",
+        "mac": "Alt+Shift+Left"
+      },
+      "description": "__MSG_cmdPrevSpace__"
+    }
+  }
+}

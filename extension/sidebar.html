@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="extensionName">Simple Spaces</title>
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <nav class="rail" data-i18n-aria-label="sidebarSpacesAria" aria-label="Spaces">
+    <div id="railSpaces" class="rail-spaces"></div>
+
+    <button id="compactHintBtn" class="compact-hint-btn" type="button" data-i18n="sidebarCompactHint">Switch to 44px slim bar →</button>
+
+    <div class="rail-footer">
+      <button id="openOptionsBtn" class="rail-util-btn" type="button" data-i18n-title="sidebarOpenOptionsTitle" title="Customize spaces">
+        <span id="optionsIconSlot"></span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="shared/i18n.js"></script>
+  <script src="shared/icons.js"></script>
+  <script src="shared/domains.js"></script>
+  <script src="shared/theme.js"></script>
+  <script src="shared/store.js"></script>
+  <script src="sidebar.js"></script>
+</body>
+</html>

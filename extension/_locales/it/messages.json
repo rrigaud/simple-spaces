@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Spazi di lavoro leggeri in stile Arc per le schede verticali native di Firefox."
+  },
+  "cmdOpenSwitcher": {
+    "message": "Mostra / nascondi barra degli spazi"
+  },
+  "cmdSwitchSpace1": {
+    "message": "Passa allo spazio 1"
+  },
+  "cmdSwitchSpace2": {
+    "message": "Passa allo spazio 2"
+  },
+  "cmdSwitchSpace3": {
+    "message": "Passa allo spazio 3"
+  },
+  "cmdSwitchSpace4": {
+    "message": "Passa allo spazio 4"
+  },
+  "cmdNextSpace": {
+    "message": "Passa allo spazio successivo"
+  },
+  "cmdPrevSpace": {
+    "message": "Passa allo spazio precedente"
+  },
+  "spaceDefaultPerso": {
+    "message": "PERSONALE"
+  },
+  "spaceDefaultPro": {
+    "message": "PROFESSIONALE"
+  },
+  "spaceDefaultFinance": {
+    "message": "FINANZA"
+  },
+  "fallbackSpaceName": {
+    "message": "SPAZIO"
+  },
+  "newSpaceDefaultName": {
+    "message": "NUOVO SPAZIO"
+  },
+  "colorSky": {
+    "message": "Blu cielo"
+  },
+  "colorIndigo": {
+    "message": "Indaco"
+  },
+  "colorViolet": {
+    "message": "Viola"
+  },
+  "colorEmerald": {
+    "message": "Smeraldo"
+  },
+  "colorAmber": {
+    "message": "Ambra"
+  },
+  "colorCoral": {
+    "message": "Corallo"
+  },
+  "colorSlate": {
+    "message": "Ardesia"
+  },
+  "iconPerso": {
+    "message": "Casa"
+  },
+  "iconUser": {
+    "message": "Account"
+  },
+  "iconPro": {
+    "message": "Lavoro"
+  },
+  "iconBank": {
+    "message": "Banca"
+  },
+  "iconBudget": {
+    "message": "Budget"
+  },
+  "iconSavings": {
+    "message": "Risparmi"
+  },
+  "iconCard": {
+    "message": "Carta"
+  },
+  "iconFinance": {
+    "message": "Finanza"
+  },
+  "iconProjects": {
+    "message": "Progetti"
+  },
+  "iconLayers": {
+    "message": "Livelli"
+  },
+  "iconTargets": {
+    "message": "Obiettivi"
+  },
+  "iconCode": {
+    "message": "Codice"
+  },
+  "iconTerminal": {
+    "message": "Terminale"
+  },
+  "iconSearch": {
+    "message": "Ricerca"
+  },
+  "iconDocs": {
+    "message": "Documenti"
+  },
+  "iconLab": {
+    "message": "R&S"
+  },
+  "iconShopping": {
+    "message": "Acquisti"
+  },
+  "iconIdeas": {
+    "message": "Idee"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "Apri link nello spazio"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — Preferenze"
+  },
+  "optionsSubtitle": {
+    "message": "Personalizza spazi, icone Lucide, tinta Firefox, contenitori e siti preferiti."
+  },
+  "statusSaved": {
+    "message": "Salvato"
+  },
+  "statusSaving": {
+    "message": "Salvataggio…"
+  },
+  "statusEditing": {
+    "message": "Modifica…"
+  },
+  "optionsSpacesTitle": {
+    "message": "Spazi"
+  },
+  "optionsAddBtn": {
+    "message": "+ Aggiungi"
+  },
+  "optionsResetBtn": {
+    "message": "Ripristina predefiniti"
+  },
+  "optionsGlobalAppearance": {
+    "message": "Aspetto globale"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. Identità"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "Nome dello spazio"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "Es: PERSONALE"
+  },
+  "optionsColorLabel": {
+    "message": "Colore"
+  },
+  "optionsCustomColorTitle": {
+    "message": "Colore personalizzato"
+  },
+  "optionsIconLabel": {
+    "message": "Icona Lucide"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Contenitore Firefox (facoltativo)"
+  },
+  "optionsContainerDesc": {
+    "message": "Isola cookie e sessioni (es. account Google/GitHub separati per Lavoro e Personale)."
+  },
+  "optionsContainerNone": {
+    "message": "Nessuno (profilo standard)"
+  },
+  "optionsContainerOption": {
+    "message": "Contenitore: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ Crea contenitore «$NAME$»",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "I contenitori di Firefox non sono disponibili in questo contesto."
+  },
+  "optionsContainerActiveNote": {
+    "message": "Le nuove schede e i siti associati di questo spazio si apriranno in questo contenitore."
+  },
+  "optionsSectionDomains": {
+    "message": "3. Siti associati («Apri sempre qui»)"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "Incolla un URL o un dominio (es."
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "): ogni scheda aperta su questo sito verrà spostata in questo spazio."
+  },
+  "optionsDomainPlaceholder": {
+    "message": "Es: github.com o https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "Aggiungi"
+  },
+  "optionsDomainInvalid": {
+    "message": "Inserisci un nome di dominio valido (es. github.com)."
+  },
+  "optionsEmptyDomains": {
+    "message": "Nessun sito associato a questo spazio al momento."
+  },
+  "optionsReassignDomainTitle": {
+    "message": "Sposta questo sito in un altro spazio"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "Rimuovi $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "Elimina questo spazio"
+  },
+  "optionsTipsHeading": {
+    "message": "Suggerimenti Firefox"
+  },
+  "tip2Bold": {
+    "message": "Schede verticali native:"
+  },
+  "tip2Text": {
+    "message": "attivale in Impostazioni → Generale → Layout del browser per nascondere automaticamente la barra orizzontale."
+  },
+  "tip3Bold": {
+    "message": "Azioni rapide:"
+  },
+  "tip3Text": {
+    "message": "nella barra degli spazi, Maiusc + clic su uno spazio per spostarvi la scheda attiva, clic centrale per aprire una nuova scheda, oppure clic destro su una scheda o un link."
+  },
+  "tip4Bold": {
+    "message": "Scorciatoie da tastiera:"
+  },
+  "tip4Middle": {
+    "message": "a"
+  },
+  "tip4And": {
+    "message": "e"
+  },
+  "tip4Custom": {
+    "message": "(personalizzabili in"
+  },
+  "tip4Close": {
+    "message": ")."
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "Apri sempre «$DOMAIN$» in $SPACE$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "Streaming"
+  },
+  "iconFilm": {
+    "message": "Cinema"
+  },
+  "iconMusic": {
+    "message": "Musica"
+  },
+  "iconGaming": {
+    "message": "Giochi"
+  },
+  "iconStudy": {
+    "message": "Studi"
+  },
+  "iconTravel": {
+    "message": "Viaggi"
+  },
+  "iconHealth": {
+    "message": "Salute"
+  },
+  "iconDesign": {
+    "message": "Design"
+  },
+  "iconNews": {
+    "message": "Notizie"
+  },
+  "iconSecurity": {
+    "message": "Sicurezza"
+  },
+  "iconSocial": {
+    "message": "Social"
+  },
+  "iconChill": {
+    "message": "Pausa"
+  },
+  "iconSport": {
+    "message": "Sport"
+  },
+  "iconFood": {
+    "message": "Cucina"
+  },
+  "iconPhoto": {
+    "message": "Foto"
+  },
+  "iconKeys": {
+    "message": "Password"
+  },
+  "iconMonitor": {
+    "message": "Schermo"
+  },
+  "iconLaptop": {
+    "message": "Laptop"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "Personalizza gli spazi"
+  },
+  "sidebarSpacesAria": {
+    "message": "Spazi"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "Clic: apri $SPACE$ • Maiusc+clic: sposta qui la scheda attiva",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "Barra laterale sottile a sinistra (userChrome.css — Consigliato)"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefox impone una larghezza minima e un'intestazione alle barre laterali delle estensioni. Applica questo codice una sola volta per ottenere la barra sottile da 44 px a sinistra delle schede native:"
+  },
+  "optionsUserChromeStep1a": {
+    "message": "Apri"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "e imposta"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "su"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "Apri"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ Cartella del profilo → Apri cartella."
+  },
+  "optionsUserChromeStep3a": {
+    "message": "Crea una cartella"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "e incolla il codice qui sotto in"
+  },
+  "optionsUserChromeStep4": {
+    "message": "Riavvia Firefox."
+  },
+  "optionsCopyCssBtn": {
+    "message": "Copia CSS"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ Copiato!"
+  },
+  "spaceDefaultShopping": {
+    "message": "ACQUISTI"
+  },
+  "spaceDefaultLeisure": {
+    "message": "SVAGO"
+  },
+  "iconBanknote": {
+    "message": "Banconote"
+  },
+  "iconDollar": {
+    "message": "Dollaro"
+  },
+  "iconCoins": {
+    "message": "Monete"
+  },
+  "iconBitcoin": {
+    "message": "Bitcoin"
+  },
+  "colorRed": {
+    "message": "Rosso"
+  },
+  "colorYellow": {
+    "message": "Giallo"
+  },
+  "colorOrange": {
+    "message": "Arancione"
+  },
+  "sidebarCompactHint": {
+    "message": "Attiva barra sottile 44 px →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "Importante: per completare l'installazione e ottenere la barra sottile da 44 px a sinistra, applica questo codice una sola volta."
+  },
+  "cmdSwitchSpace5": {
+    "message": "Passa allo spazio 5"
+  },
+  "menuSpaceNewTab": {
+    "message": "Nuova scheda in $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "Chiudi $COUNT$ scheda/e in $SPACE$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "Personalizza spazi..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "Fai clic per confermare"
+  },
+  "optionsExportBtn": {
+    "message": "Esporta JSON"
+  },
+  "optionsImportBtn": {
+    "message": "Importa JSON"
+  },
+  "statusExported": {
+    "message": "Esportato"
+  },
+  "statusImported": {
+    "message": "Importato"
+  },
+  "statusImportError": {
+    "message": "File JSON non valido"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "Disattiva audio di $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "Riattiva audio di $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "Tinta dinamica morbida"
+  },
+  "tintModeNone": {
+    "message": "Nessuna tinta"
+  },
+  "tintModeSubtle": {
+    "message": "Tinta discreta"
+  },
+  "tintModeStrong": {
+    "message": "Tinta decisa"
+  },
+  "optionsLabelLabel": {
+    "message": "Visualizzazione etichetta spazio"
+  },
+  "labelModeNone": {
+    "message": "Nessuna etichetta"
+  },
+  "labelModeDynamic": {
+    "message": "Etichetta dinamica"
+  },
+  "labelModeAll": {
+    "message": "Etichetta"
+  },
+  "optionsBadgeLabel": {
+    "message": "Visualizzazione contatore schede"
+  },
+  "badgeModeNone": {
+    "message": "Nessun contatore"
+  },
+  "badgeModeDynamic": {
+    "message": "Contatore dinamico"
+  },
+  "badgeModeAll": {
+    "message": "Contatore"
+  }
+}

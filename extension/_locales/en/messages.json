@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Lightweight Arc-style workspaces for Firefox's native vertical tabs."
+  },
+  "cmdOpenSwitcher": {
+    "message": "Toggle workspace sidebar"
+  },
+  "cmdSwitchSpace1": {
+    "message": "Switch to space 1"
+  },
+  "cmdSwitchSpace2": {
+    "message": "Switch to space 2"
+  },
+  "cmdSwitchSpace3": {
+    "message": "Switch to space 3"
+  },
+  "cmdSwitchSpace4": {
+    "message": "Switch to space 4"
+  },
+  "cmdNextSpace": {
+    "message": "Switch to next space"
+  },
+  "cmdPrevSpace": {
+    "message": "Switch to previous space"
+  },
+  "spaceDefaultPerso": {
+    "message": "PERSONAL"
+  },
+  "spaceDefaultPro": {
+    "message": "PROFESSIONAL"
+  },
+  "spaceDefaultFinance": {
+    "message": "FINANCE"
+  },
+  "fallbackSpaceName": {
+    "message": "SPACE"
+  },
+  "newSpaceDefaultName": {
+    "message": "NEW SPACE"
+  },
+  "colorSky": {
+    "message": "Sky blue"
+  },
+  "colorIndigo": {
+    "message": "Indigo"
+  },
+  "colorViolet": {
+    "message": "Purple"
+  },
+  "colorEmerald": {
+    "message": "Emerald"
+  },
+  "colorAmber": {
+    "message": "Amber"
+  },
+  "colorCoral": {
+    "message": "Coral"
+  },
+  "colorSlate": {
+    "message": "Slate"
+  },
+  "iconPerso": {
+    "message": "Home"
+  },
+  "iconUser": {
+    "message": "Account"
+  },
+  "iconPro": {
+    "message": "Work"
+  },
+  "iconBank": {
+    "message": "Bank"
+  },
+  "iconBudget": {
+    "message": "Budget"
+  },
+  "iconSavings": {
+    "message": "Savings"
+  },
+  "iconCard": {
+    "message": "Card"
+  },
+  "iconFinance": {
+    "message": "Finance"
+  },
+  "iconProjects": {
+    "message": "Projects"
+  },
+  "iconLayers": {
+    "message": "Stacks"
+  },
+  "iconTargets": {
+    "message": "Goals"
+  },
+  "iconCode": {
+    "message": "Code"
+  },
+  "iconTerminal": {
+    "message": "Terminal"
+  },
+  "iconSearch": {
+    "message": "Search"
+  },
+  "iconDocs": {
+    "message": "Docs"
+  },
+  "iconLab": {
+    "message": "R&D"
+  },
+  "iconShopping": {
+    "message": "Shopping"
+  },
+  "iconIdeas": {
+    "message": "Ideas"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "Open link in space"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — Preferences"
+  },
+  "optionsSubtitle": {
+    "message": "Customize your spaces, Lucide icons, Firefox tint, containers, and favorite sites."
+  },
+  "statusSaved": {
+    "message": "Saved"
+  },
+  "statusSaving": {
+    "message": "Saving…"
+  },
+  "statusEditing": {
+    "message": "Editing…"
+  },
+  "optionsSpacesTitle": {
+    "message": "Spaces"
+  },
+  "optionsAddBtn": {
+    "message": "+ Add"
+  },
+  "optionsResetBtn": {
+    "message": "Reset to defaults"
+  },
+  "optionsGlobalAppearance": {
+    "message": "Global appearance"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. Identity"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "Space name"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "e.g. PERSONAL"
+  },
+  "optionsColorLabel": {
+    "message": "Color"
+  },
+  "optionsCustomColorTitle": {
+    "message": "Custom color"
+  },
+  "optionsIconLabel": {
+    "message": "Lucide icon"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Firefox Container (optional)"
+  },
+  "optionsContainerDesc": {
+    "message": "Isolate cookies and sessions (e.g., separate Google/GitHub accounts for Work and Personal)."
+  },
+  "optionsContainerNone": {
+    "message": "None (standard profile)"
+  },
+  "optionsContainerOption": {
+    "message": "Container: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ Create container \"$NAME$\"",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "Firefox containers are not available in this context."
+  },
+  "optionsContainerActiveNote": {
+    "message": "New tabs and associated sites in this space will open in this container."
+  },
+  "optionsSectionDomains": {
+    "message": "3. Associated sites (\"Always open here\")"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "Paste a URL or domain (e.g."
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "): any tab opened on this site will move to this space."
+  },
+  "optionsDomainPlaceholder": {
+    "message": "e.g. github.com or https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "Add"
+  },
+  "optionsDomainInvalid": {
+    "message": "Enter a valid domain name (e.g. github.com)."
+  },
+  "optionsEmptyDomains": {
+    "message": "No sites associated with this space yet."
+  },
+  "optionsReassignDomainTitle": {
+    "message": "Move this site to another space"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "Remove $DOMAIN$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "Delete this space"
+  },
+  "optionsTipsHeading": {
+    "message": "Firefox tips"
+  },
+  "tip2Bold": {
+    "message": "Native vertical tabs:"
+  },
+  "tip2Text": {
+    "message": "enable them in Settings → General → Browser Layout to automatically hide the horizontal tab bar."
+  },
+  "tip3Bold": {
+    "message": "Quick actions:"
+  },
+  "tip3Text": {
+    "message": "in the workspace sidebar, Shift + click a space to move the active tab there, middle-click to open a new tab, or right-click a tab or web link."
+  },
+  "tip4Bold": {
+    "message": "Keyboard shortcuts:"
+  },
+  "tip4Middle": {
+    "message": "to"
+  },
+  "tip4And": {
+    "message": "and"
+  },
+  "tip4Custom": {
+    "message": "(customizable in"
+  },
+  "tip4Close": {
+    "message": ")."
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "Always open \"$DOMAIN$\" in $SPACE$",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "Streaming"
+  },
+  "iconFilm": {
+    "message": "Cinema"
+  },
+  "iconMusic": {
+    "message": "Music"
+  },
+  "iconGaming": {
+    "message": "Gaming"
+  },
+  "iconStudy": {
+    "message": "Studies"
+  },
+  "iconTravel": {
+    "message": "Travel"
+  },
+  "iconHealth": {
+    "message": "Wellness"
+  },
+  "iconDesign": {
+    "message": "Design"
+  },
+  "iconNews": {
+    "message": "News"
+  },
+  "iconSecurity": {
+    "message": "Security"
+  },
+  "iconSocial": {
+    "message": "Social"
+  },
+  "iconChill": {
+    "message": "Break"
+  },
+  "iconSport": {
+    "message": "Sport"
+  },
+  "iconFood": {
+    "message": "Cooking"
+  },
+  "iconPhoto": {
+    "message": "Photo"
+  },
+  "iconKeys": {
+    "message": "Passwords"
+  },
+  "iconMonitor": {
+    "message": "Desktop"
+  },
+  "iconLaptop": {
+    "message": "Laptop"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "Customize spaces"
+  },
+  "sidebarSpacesAria": {
+    "message": "Spaces"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "Click: open $SPACE$ • Shift+click: move active tab here",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "Thin left sidebar (userChrome.css — Recommended)"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefox restricts sidebar panels to a minimum width and adds a header by default. Apply this snippet once to get the 44px rail on the left of native tabs:"
+  },
+  "optionsUserChromeStep1a": {
+    "message": "Open"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "and set"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "to"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "Open"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ Profile Folder → Open Folder."
+  },
+  "optionsUserChromeStep3a": {
+    "message": "Create a"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "folder and paste the CSS below into"
+  },
+  "optionsUserChromeStep4": {
+    "message": "Restart Firefox."
+  },
+  "optionsCopyCssBtn": {
+    "message": "Copy CSS"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ Copied!"
+  },
+  "spaceDefaultShopping": {
+    "message": "SHOPPING"
+  },
+  "spaceDefaultLeisure": {
+    "message": "LEISURE"
+  },
+  "iconBanknote": {
+    "message": "Cash"
+  },
+  "iconDollar": {
+    "message": "Dollar"
+  },
+  "iconCoins": {
+    "message": "Coins"
+  },
+  "iconBitcoin": {
+    "message": "Bitcoin"
+  },
+  "colorRed": {
+    "message": "Red"
+  },
+  "colorYellow": {
+    "message": "Yellow"
+  },
+  "colorOrange": {
+    "message": "Orange"
+  },
+  "sidebarCompactHint": {
+    "message": "Switch to 44px slim bar →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "Important: to finish setup and get the 44px slim bar on the left, apply this snippet once."
+  },
+  "cmdSwitchSpace5": {
+    "message": "Switch to space 5"
+  },
+  "menuSpaceNewTab": {
+    "message": "New tab in $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "Close $COUNT$ tab(s) in $SPACE$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "Customize spaces..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "Click again to confirm"
+  },
+  "optionsExportBtn": {
+    "message": "Export JSON"
+  },
+  "optionsImportBtn": {
+    "message": "Import JSON"
+  },
+  "statusExported": {
+    "message": "Exported"
+  },
+  "statusImported": {
+    "message": "Imported"
+  },
+  "statusImportError": {
+    "message": "Invalid JSON file"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "Mute $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "Unmute $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "Dynamic soft tint"
+  },
+  "tintModeNone": {
+    "message": "No tint"
+  },
+  "tintModeSubtle": {
+    "message": "Subtle tint"
+  },
+  "tintModeStrong": {
+    "message": "Rich tint"
+  },
+  "optionsLabelLabel": {
+    "message": "Space label display"
+  },
+  "labelModeNone": {
+    "message": "No label"
+  },
+  "labelModeDynamic": {
+    "message": "Dynamic label"
+  },
+  "labelModeAll": {
+    "message": "Label"
+  },
+  "optionsBadgeLabel": {
+    "message": "Tab counter display"
+  },
+  "badgeModeNone": {
+    "message": "No counter"
+  },
+  "badgeModeDynamic": {
+    "message": "Dynamic counter"
+  },
+  "badgeModeAll": {
+    "message": "Counter"
+  }
+}

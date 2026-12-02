@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Firefox के नेटिव वर्टिकल टैब्स के लिए Arc जैसा हल्का और सरल वर्कस्पेस।"
+  },
+  "cmdOpenSwitcher": {
+    "message": "स्पेस साइडबार दिखाएं / छिपाएं"
+  },
+  "cmdSwitchSpace1": {
+    "message": "स्पेस 1 पर जाएं"
+  },
+  "cmdSwitchSpace2": {
+    "message": "स्पेस 2 पर जाएं"
+  },
+  "cmdSwitchSpace3": {
+    "message": "स्पेस 3 पर जाएं"
+  },
+  "cmdSwitchSpace4": {
+    "message": "स्पेस 4 पर जाएं"
+  },
+  "cmdNextSpace": {
+    "message": "अगले स्पेस पर जाएं"
+  },
+  "cmdPrevSpace": {
+    "message": "पिछले स्पेस पर जाएं"
+  },
+  "spaceDefaultPerso": {
+    "message": "निजी"
+  },
+  "spaceDefaultPro": {
+    "message": "व्यावसायिक"
+  },
+  "spaceDefaultFinance": {
+    "message": "वित्त"
+  },
+  "fallbackSpaceName": {
+    "message": "स्पेस"
+  },
+  "newSpaceDefaultName": {
+    "message": "नया स्पेस"
+  },
+  "colorSky": {
+    "message": "आसमानी"
+  },
+  "colorIndigo": {
+    "message": "नील"
+  },
+  "colorViolet": {
+    "message": "बैंगनी"
+  },
+  "colorEmerald": {
+    "message": "हरा"
+  },
+  "colorAmber": {
+    "message": "एम्बर"
+  },
+  "colorCoral": {
+    "message": "कोरल"
+  },
+  "colorSlate": {
+    "message": "स्लेट"
+  },
+  "iconPerso": {
+    "message": "होम"
+  },
+  "iconUser": {
+    "message": "खाता"
+  },
+  "iconPro": {
+    "message": "कार्य"
+  },
+  "iconBank": {
+    "message": "बैंक"
+  },
+  "iconBudget": {
+    "message": "बजट"
+  },
+  "iconSavings": {
+    "message": "बचत"
+  },
+  "iconCard": {
+    "message": "कार्ड"
+  },
+  "iconFinance": {
+    "message": "वित्त"
+  },
+  "iconProjects": {
+    "message": "प्रोजेक्ट"
+  },
+  "iconLayers": {
+    "message": "परतें"
+  },
+  "iconTargets": {
+    "message": "लक्ष्य"
+  },
+  "iconCode": {
+    "message": "कोड"
+  },
+  "iconTerminal": {
+    "message": "टर्मिनल"
+  },
+  "iconSearch": {
+    "message": "खोज"
+  },
+  "iconDocs": {
+    "message": "दस्तावेज़"
+  },
+  "iconLab": {
+    "message": "शोध"
+  },
+  "iconShopping": {
+    "message": "खरीदारी"
+  },
+  "iconIdeas": {
+    "message": "विचार"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "लिंक को स्पेस में खोलें"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — प्राथमिकताएं"
+  },
+  "optionsSubtitle": {
+    "message": "अपने स्पेस, Lucide आइकन, Firefox रंग, कंटेनर और पसंदीदा साइट्स को कस्टमाइज़ करें।"
+  },
+  "statusSaved": {
+    "message": "सहेजा गया"
+  },
+  "statusSaving": {
+    "message": "सहेजा जा रहा है…"
+  },
+  "statusEditing": {
+    "message": "संपादन…"
+  },
+  "optionsSpacesTitle": {
+    "message": "स्पेस"
+  },
+  "optionsAddBtn": {
+    "message": "+ जोड़ें"
+  },
+  "optionsResetBtn": {
+    "message": "डिफ़ॉल्ट रीसेट करें"
+  },
+  "optionsGlobalAppearance": {
+    "message": "सामान्य रूप"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. पहचान"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "स्पेस का नाम"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "जैसे: निजी"
+  },
+  "optionsColorLabel": {
+    "message": "रंग"
+  },
+  "optionsCustomColorTitle": {
+    "message": "कस्टम रंग"
+  },
+  "optionsIconLabel": {
+    "message": "Lucide आइकन"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Firefox कंटेनर (वैकल्पिक)"
+  },
+  "optionsContainerDesc": {
+    "message": "कुकीज़ और सेशन को अलग रखें (जैसे कार्य और निजी के लिए अलग Google/GitHub खाते)।"
+  },
+  "optionsContainerNone": {
+    "message": "कोई नहीं (मानक प्रोफ़ाइल)"
+  },
+  "optionsContainerOption": {
+    "message": "कंटेनर: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ कंटेनर “$NAME$” बनाएं",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "इस संदर्भ में Firefox कंटेनर उपलब्ध नहीं हैं।"
+  },
+  "optionsContainerActiveNote": {
+    "message": "इस स्पेस के नए टैब और जुड़ी साइट्स इसी कंटेनर में खुलेंगी।"
+  },
+  "optionsSectionDomains": {
+    "message": "3. जुड़ी हुई साइट्स (“हमेशा यहाँ खोलें”)"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "कोई URL या डोमेन पेस्ट करें (जैसे"
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "): इस साइट पर खुलने वाला कोई भी टैब इस स्पेस में आ जाएगा।"
+  },
+  "optionsDomainPlaceholder": {
+    "message": "जैसे: github.com या https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "जोड़ें"
+  },
+  "optionsDomainInvalid": {
+    "message": "कृपया एक मान्य डोमेन नाम दर्ज करें (जैसे github.com)।"
+  },
+  "optionsEmptyDomains": {
+    "message": "इस स्पेस से अभी तक कोई साइट नहीं जुड़ी है।"
+  },
+  "optionsReassignDomainTitle": {
+    "message": "इस साइट को दूसरे स्पेस में ले जाएं"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "$DOMAIN$ हटाएं",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "यह स्पेस हटाएं"
+  },
+  "optionsTipsHeading": {
+    "message": "Firefox सुझाव"
+  },
+  "tip2Bold": {
+    "message": "नेटिव वर्टिकल टैब्स:"
+  },
+  "tip2Text": {
+    "message": "ऊपरी हॉरिजॉन्टल टैब बार को अपने-आप छिपाने के लिए Settings → General → Browser Layout में इन्हें सक्षम करें।"
+  },
+  "tip3Bold": {
+    "message": "त्वरित क्रियाएं:"
+  },
+  "tip3Text": {
+    "message": "स्पेस साइडबार में किसी स्पेस पर Shift + क्लिक करने से सक्रिय टैब वहाँ चला जाता है, मिडिल-क्लिक से नया टैब खुलता है, या टैब/लिंक पर राइट-क्लिक करें।"
+  },
+  "tip4Bold": {
+    "message": "कीबोर्ड शॉर्टकट:"
+  },
+  "tip4Middle": {
+    "message": "से"
+  },
+  "tip4And": {
+    "message": "और"
+  },
+  "tip4Custom": {
+    "message": "(इन्हें"
+  },
+  "tip4Close": {
+    "message": "में बदला जा सकता है)।"
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "“$DOMAIN$” को हमेशा $SPACE$ में खोलें",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "स्ट्रीमिंग"
+  },
+  "iconFilm": {
+    "message": "सिनेमा"
+  },
+  "iconMusic": {
+    "message": "संगीत"
+  },
+  "iconGaming": {
+    "message": "गेमिंग"
+  },
+  "iconStudy": {
+    "message": "पढ़ाई"
+  },
+  "iconTravel": {
+    "message": "यात्रा"
+  },
+  "iconHealth": {
+    "message": "स्वास्थ्य"
+  },
+  "iconDesign": {
+    "message": "डिज़ाइन"
+  },
+  "iconNews": {
+    "message": "समाचार"
+  },
+  "iconSecurity": {
+    "message": "सुरक्षा"
+  },
+  "iconSocial": {
+    "message": "सोशल"
+  },
+  "iconChill": {
+    "message": "विराम"
+  },
+  "iconSport": {
+    "message": "खेल"
+  },
+  "iconFood": {
+    "message": "रसोई"
+  },
+  "iconPhoto": {
+    "message": "फ़ोटो"
+  },
+  "iconKeys": {
+    "message": "पासवर्ड"
+  },
+  "iconMonitor": {
+    "message": "मॉनिटर"
+  },
+  "iconLaptop": {
+    "message": "लैपटॉप"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "स्पेस कस्टमाइज़ करें"
+  },
+  "sidebarSpacesAria": {
+    "message": "स्पेस"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "क्लिक: $SPACE$ खोलें • Shift+क्लिक: सक्रिय टैब यहाँ लाएं",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "पतला बायाँ साइडबार (userChrome.css — अनुशंसित)"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefox डिफ़ॉल्ट रूप से एक्सटेंशन साइडबार पर न्यूनतम चौड़ाई और हेडर लगाता है। नेटिव टैब्स के बाईं ओर 44px की पतली पट्टी पाने के लिए इसे एक बार सेट करें:"
+  },
+  "optionsUserChromeStep1a": {
+    "message": "खोलें"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "और"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "को सेट करें:"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "खोलें"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ प्रोफ़ाइल फ़ोल्डर → फ़ोल्डर खोलें।"
+  },
+  "optionsUserChromeStep3a": {
+    "message": "एक फ़ोल्डर बनाएं"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "और नीचे दिया गया CSS इस फ़ाइल में पेस्ट करें:"
+  },
+  "optionsUserChromeStep4": {
+    "message": "Firefox को पुनरारंभ करें।"
+  },
+  "optionsCopyCssBtn": {
+    "message": "CSS कॉपी करें"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ कॉपी हो गया!"
+  },
+  "spaceDefaultShopping": {
+    "message": "खरीदारी"
+  },
+  "spaceDefaultLeisure": {
+    "message": "मनोरंजन"
+  },
+  "iconBanknote": {
+    "message": "नोट"
+  },
+  "iconDollar": {
+    "message": "डॉलर"
+  },
+  "iconCoins": {
+    "message": "सिक्के"
+  },
+  "iconBitcoin": {
+    "message": "बिटकॉइन"
+  },
+  "colorRed": {
+    "message": "लाल"
+  },
+  "colorYellow": {
+    "message": "पीला"
+  },
+  "colorOrange": {
+    "message": "नारंगी"
+  },
+  "sidebarCompactHint": {
+    "message": "44px पतली पट्टी सक्षम करें →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "महत्वपूर्ण: सेटअप पूरा करने और बाईं ओर 44px की पतली पट्टी पाने के लिए इसे एक बार लागू करें।"
+  },
+  "cmdSwitchSpace5": {
+    "message": "स्पेस 5 पर जाएं"
+  },
+  "menuSpaceNewTab": {
+    "message": "$SPACE$ में नया टैब",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "$SPACE$ के $COUNT$ टैब बंद करें",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "स्पेस कस्टमाइज़ करें..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "पुष्टि करने के लिए फिर क्लिक करें"
+  },
+  "optionsExportBtn": {
+    "message": "JSON निर्यात करें"
+  },
+  "optionsImportBtn": {
+    "message": "JSON आयात करें"
+  },
+  "statusExported": {
+    "message": "निर्यात हो गया"
+  },
+  "statusImported": {
+    "message": "आयात हो गया"
+  },
+  "statusImportError": {
+    "message": "अमान्य JSON फ़ाइल"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "$SPACE$ को म्यूट करें",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "$SPACE$ को अनम्यूट करें",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "डायनामिक सॉफ्ट टिंट"
+  },
+  "tintModeNone": {
+    "message": "कोई टिंट नहीं"
+  },
+  "tintModeSubtle": {
+    "message": "हल्का टिंट"
+  },
+  "tintModeStrong": {
+    "message": "गहरा टिंट"
+  },
+  "optionsLabelLabel": {
+    "message": "स्पेस लेबल प्रदर्शन"
+  },
+  "labelModeNone": {
+    "message": "कोई लेबल नहीं"
+  },
+  "labelModeDynamic": {
+    "message": "डायनामिक लेबल"
+  },
+  "labelModeAll": {
+    "message": "लेबल"
+  },
+  "optionsBadgeLabel": {
+    "message": "टैब काउंटर प्रदर्शन"
+  },
+  "badgeModeNone": {
+    "message": "कोई काउंटर नहीं"
+  },
+  "badgeModeDynamic": {
+    "message": "डायनामिक काउंटर"
+  },
+  "badgeModeAll": {
+    "message": "काउंटर"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Firefoxのネイティブ垂直タブ向けの軽量なArc風ワークスペース。"
+  },
+  "cmdOpenSwitcher": {
+    "message": "スペースのサイドバーを表示 / 非表示"
+  },
+  "cmdSwitchSpace1": {
+    "message": "スペース1に切り替え"
+  },
+  "cmdSwitchSpace2": {
+    "message": "スペース2に切り替え"
+  },
+  "cmdSwitchSpace3": {
+    "message": "スペース3に切り替え"
+  },
+  "cmdSwitchSpace4": {
+    "message": "スペース4に切り替え"
+  },
+  "cmdNextSpace": {
+    "message": "次のスペースへ移動"
+  },
+  "cmdPrevSpace": {
+    "message": "前のスペースへ移動"
+  },
+  "spaceDefaultPerso": {
+    "message": "個人"
+  },
+  "spaceDefaultPro": {
+    "message": "仕事"
+  },
+  "spaceDefaultFinance": {
+    "message": "金融"
+  },
+  "fallbackSpaceName": {
+    "message": "スペース"
+  },
+  "newSpaceDefaultName": {
+    "message": "新しいスペース"
+  },
+  "colorSky": {
+    "message": "スカイブルー"
+  },
+  "colorIndigo": {
+    "message": "インディゴ"
+  },
+  "colorViolet": {
+    "message": "パープル"
+  },
+  "colorEmerald": {
+    "message": "エメラルド"
+  },
+  "colorAmber": {
+    "message": "アンバー"
+  },
+  "colorCoral": {
+    "message": "コーラル"
+  },
+  "colorSlate": {
+    "message": "スレート"
+  },
+  "iconPerso": {
+    "message": "ホーム"
+  },
+  "iconUser": {
+    "message": "アカウント"
+  },
+  "iconPro": {
+    "message": "仕事"
+  },
+  "iconBank": {
+    "message": "銀行"
+  },
+  "iconBudget": {
+    "message": "家計"
+  },
+  "iconSavings": {
+    "message": "貯蓄"
+  },
+  "iconCard": {
+    "message": "カード"
+  },
+  "iconFinance": {
+    "message": "金融"
+  },
+  "iconProjects": {
+    "message": "企画"
+  },
+  "iconLayers": {
+    "message": "階層"
+  },
+  "iconTargets": {
+    "message": "目標"
+  },
+  "iconCode": {
+    "message": "コード"
+  },
+  "iconTerminal": {
+    "message": "端末"
+  },
+  "iconSearch": {
+    "message": "検索"
+  },
+  "iconDocs": {
+    "message": "資料"
+  },
+  "iconLab": {
+    "message": "研究"
+  },
+  "iconShopping": {
+    "message": "買物"
+  },
+  "iconIdeas": {
+    "message": "アイデア"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "リンクをスペースで開く"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — 設定"
+  },
+  "optionsSubtitle": {
+    "message": "スペース、Lucideアイコン、Firefoxの配色、コンテナー、お気に入りサイトをカスタマイズします。"
+  },
+  "statusSaved": {
+    "message": "保存済み"
+  },
+  "statusSaving": {
+    "message": "保存中…"
+  },
+  "statusEditing": {
+    "message": "編集中…"
+  },
+  "optionsSpacesTitle": {
+    "message": "スペース"
+  },
+  "optionsAddBtn": {
+    "message": "+ 追加"
+  },
+  "optionsResetBtn": {
+    "message": "初期設定に戻す"
+  },
+  "optionsGlobalAppearance": {
+    "message": "全体デザイン"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. 基本情報"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "スペース名"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "例：個人"
+  },
+  "optionsColorLabel": {
+    "message": "カラー"
+  },
+  "optionsCustomColorTitle": {
+    "message": "カスタムカラー"
+  },
+  "optionsIconLabel": {
+    "message": "Lucideアイコン"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Firefoxコンテナー（任意）"
+  },
+  "optionsContainerDesc": {
+    "message": "Cookieとセッションを分離します（仕事用と個人用のGoogle/GitHubアカウントを分けたい場合など）。"
+  },
+  "optionsContainerNone": {
+    "message": "なし（標準プロファイル）"
+  },
+  "optionsContainerOption": {
+    "message": "コンテナー：$NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ コンテナー「$NAME$」を作成",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "この環境ではFirefoxコンテナーを利用できません。"
+  },
+  "optionsContainerActiveNote": {
+    "message": "このスペースの新しいタブと関連サイトはこのコンテナーで開きます。"
+  },
+  "optionsSectionDomains": {
+    "message": "3. 関連サイト（常にこのスペースで開く）"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "URLまたはドメインを貼り付けます（例："
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "）：このサイトで開いたタブは自動的にこのスペースへ移動します。"
+  },
+  "optionsDomainPlaceholder": {
+    "message": "例：github.com または https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "追加"
+  },
+  "optionsDomainInvalid": {
+    "message": "有効なドメイン名を入力してください（例：github.com）。"
+  },
+  "optionsEmptyDomains": {
+    "message": "このスペースに関連付けられたサイトはまだありません。"
+  },
+  "optionsReassignDomainTitle": {
+    "message": "このサイトを別のスペースに移動"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "$DOMAIN$を削除",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "このスペースを削除"
+  },
+  "optionsTipsHeading": {
+    "message": "Firefoxのヒント"
+  },
+  "tip2Bold": {
+    "message": "ネイティブ垂直タブ："
+  },
+  "tip2Text": {
+    "message": "「設定 → 一般 → ブラウザーレイアウト」で有効にすると、上部の水平タブバーが自動的に非表示になります。"
+  },
+  "tip3Bold": {
+    "message": "クイック操作："
+  },
+  "tip3Text": {
+    "message": "スペースバーでShift+クリックすると現在のタブをそのスペースへ移動、中クリックで新しいタブを作成、タブやリンクの右クリックメニューも利用できます。"
+  },
+  "tip4Bold": {
+    "message": "キーボードショートカット："
+  },
+  "tip4Middle": {
+    "message": "〜"
+  },
+  "tip4And": {
+    "message": "および"
+  },
+  "tip4Custom": {
+    "message": "（変更は"
+  },
+  "tip4Close": {
+    "message": "から行えます）。"
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "「$DOMAIN$」を常に$SPACE$で開く",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "配信"
+  },
+  "iconFilm": {
+    "message": "映画"
+  },
+  "iconMusic": {
+    "message": "音楽"
+  },
+  "iconGaming": {
+    "message": "ゲーム"
+  },
+  "iconStudy": {
+    "message": "学習"
+  },
+  "iconTravel": {
+    "message": "旅行"
+  },
+  "iconHealth": {
+    "message": "健康"
+  },
+  "iconDesign": {
+    "message": "デザイン"
+  },
+  "iconNews": {
+    "message": "ニュース"
+  },
+  "iconSecurity": {
+    "message": "管理"
+  },
+  "iconSocial": {
+    "message": "SNS"
+  },
+  "iconChill": {
+    "message": "休憩"
+  },
+  "iconSport": {
+    "message": "運動"
+  },
+  "iconFood": {
+    "message": "料理"
+  },
+  "iconPhoto": {
+    "message": "写真"
+  },
+  "iconKeys": {
+    "message": "鍵"
+  },
+  "iconMonitor": {
+    "message": "画面"
+  },
+  "iconLaptop": {
+    "message": "PC"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "スペースをカスタマイズ"
+  },
+  "sidebarSpacesAria": {
+    "message": "スペース"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "クリック：$SPACE$を開く • Shift+クリック：現在のタブをここへ移動",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "極細の左サイドバー（userChrome.css — 推奨）"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefoxは既定で拡張サイドバーに最小幅とヘッダーを表示します。一度だけ以下を設定すると、ネイティブタブの左側に44pxのスリムバーを表示できます："
+  },
+  "optionsUserChromeStep1a": {
+    "message": "アドレスバーで"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "を開き、"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "を以下に変更："
+  },
+  "optionsUserChromeStep2a": {
+    "message": "開く："
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ プロファイルフォルダー → フォルダーを開く。"
+  },
+  "optionsUserChromeStep3a": {
+    "message": "フォルダー"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "を作成し、下のCSSを次のファイルに貼り付けます："
+  },
+  "optionsUserChromeStep4": {
+    "message": "Firefoxを再起動します。"
+  },
+  "optionsCopyCssBtn": {
+    "message": "CSSをコピー"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ コピー済み"
+  },
+  "spaceDefaultShopping": {
+    "message": "買い物"
+  },
+  "spaceDefaultLeisure": {
+    "message": "趣味"
+  },
+  "iconBanknote": {
+    "message": "紙幣"
+  },
+  "iconDollar": {
+    "message": "ドル"
+  },
+  "iconCoins": {
+    "message": "硬貨"
+  },
+  "iconBitcoin": {
+    "message": "Bitcoin"
+  },
+  "colorRed": {
+    "message": "レッド"
+  },
+  "colorYellow": {
+    "message": "イエロー"
+  },
+  "colorOrange": {
+    "message": "オレンジ"
+  },
+  "sidebarCompactHint": {
+    "message": "44px スリムバーを有効にする →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "重要：セットアップを完了し、左側に44pxのスリムバーを表示するには、以下を一度だけ設定してください。"
+  },
+  "cmdSwitchSpace5": {
+    "message": "スペース 5 に切り替え"
+  },
+  "menuSpaceNewTab": {
+    "message": "$SPACE$ で新しいタブ",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "$SPACE$ のタブ $COUNT$ 件を閉じる",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "スペースをカスタマイズ..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "もう一度クリックして確定"
+  },
+  "optionsExportBtn": {
+    "message": "JSON エクスポート"
+  },
+  "optionsImportBtn": {
+    "message": "JSON インポート"
+  },
+  "statusExported": {
+    "message": "エクスポート完了"
+  },
+  "statusImported": {
+    "message": "インポート完了"
+  },
+  "statusImportError": {
+    "message": "無効な JSON ファイル"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "$SPACE$ をミュート",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "$SPACE$ のミュートを解除",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "ダイナミックカラーティント"
+  },
+  "tintModeNone": {
+    "message": "ティントなし"
+  },
+  "tintModeSubtle": {
+    "message": "控えめなティント"
+  },
+  "tintModeStrong": {
+    "message": "しっかりしたティント"
+  },
+  "optionsLabelLabel": {
+    "message": "スペース名の表示"
+  },
+  "labelModeNone": {
+    "message": "ラベルなし"
+  },
+  "labelModeDynamic": {
+    "message": "動的ラベル"
+  },
+  "labelModeAll": {
+    "message": "ラベル"
+  },
+  "optionsBadgeLabel": {
+    "message": "タブ数カウンターの表示"
+  },
+  "badgeModeNone": {
+    "message": "カウンターなし"
+  },
+  "badgeModeDynamic": {
+    "message": "動的カウンター"
+  },
+  "badgeModeAll": {
+    "message": "カウンター"
+  }
+}

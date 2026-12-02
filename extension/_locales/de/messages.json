@@ -1,0 +1,506 @@
+{
+  "extensionName": {
+    "message": "Simple Spaces"
+  },
+  "extensionDescription": {
+    "message": "Schlanke Arbeitsbereiche im Arc-Stil für Firefoxs native vertikale Tabs."
+  },
+  "cmdOpenSwitcher": {
+    "message": "Bereichs-Seitenleiste ein-/ausblenden"
+  },
+  "cmdSwitchSpace1": {
+    "message": "Zu Bereich 1 wechseln"
+  },
+  "cmdSwitchSpace2": {
+    "message": "Zu Bereich 2 wechseln"
+  },
+  "cmdSwitchSpace3": {
+    "message": "Zu Bereich 3 wechseln"
+  },
+  "cmdSwitchSpace4": {
+    "message": "Zu Bereich 4 wechseln"
+  },
+  "cmdNextSpace": {
+    "message": "Zum nächsten Bereich wechseln"
+  },
+  "cmdPrevSpace": {
+    "message": "Zum vorherigen Bereich wechseln"
+  },
+  "spaceDefaultPerso": {
+    "message": "PRIVAT"
+  },
+  "spaceDefaultPro": {
+    "message": "BERUFLICH"
+  },
+  "spaceDefaultFinance": {
+    "message": "FINANZEN"
+  },
+  "fallbackSpaceName": {
+    "message": "BEREICH"
+  },
+  "newSpaceDefaultName": {
+    "message": "NEUER BEREICH"
+  },
+  "colorSky": {
+    "message": "Himmelblau"
+  },
+  "colorIndigo": {
+    "message": "Indigo"
+  },
+  "colorViolet": {
+    "message": "Violett"
+  },
+  "colorEmerald": {
+    "message": "Smaragd"
+  },
+  "colorAmber": {
+    "message": "Bernstein"
+  },
+  "colorCoral": {
+    "message": "Koralle"
+  },
+  "colorSlate": {
+    "message": "Schiefer"
+  },
+  "iconPerso": {
+    "message": "Privat"
+  },
+  "iconUser": {
+    "message": "Konto"
+  },
+  "iconPro": {
+    "message": "Arbeit"
+  },
+  "iconBank": {
+    "message": "Bank"
+  },
+  "iconBudget": {
+    "message": "Budget"
+  },
+  "iconSavings": {
+    "message": "Sparen"
+  },
+  "iconCard": {
+    "message": "Karte"
+  },
+  "iconFinance": {
+    "message": "Finanzen"
+  },
+  "iconProjects": {
+    "message": "Projekte"
+  },
+  "iconLayers": {
+    "message": "Ebenen"
+  },
+  "iconTargets": {
+    "message": "Ziele"
+  },
+  "iconCode": {
+    "message": "Code"
+  },
+  "iconTerminal": {
+    "message": "Terminal"
+  },
+  "iconSearch": {
+    "message": "Suche"
+  },
+  "iconDocs": {
+    "message": "Doku"
+  },
+  "iconLab": {
+    "message": "F&E"
+  },
+  "iconShopping": {
+    "message": "Einkauf"
+  },
+  "iconIdeas": {
+    "message": "Ideen"
+  },
+  "menuOpenLinkInSpace": {
+    "message": "Link in Bereich öffnen"
+  },
+  "optionsPageTitle": {
+    "message": "Simple Spaces — Einstellungen"
+  },
+  "optionsSubtitle": {
+    "message": "Passe deine Bereiche, Lucide-Symbole, die Firefox-Tönung, Container und Lieblingswebsites an."
+  },
+  "statusSaved": {
+    "message": "Gespeichert"
+  },
+  "statusSaving": {
+    "message": "Speichern…"
+  },
+  "statusEditing": {
+    "message": "Wird bearbeitet…"
+  },
+  "optionsSpacesTitle": {
+    "message": "Bereiche"
+  },
+  "optionsAddBtn": {
+    "message": "+ Hinzufügen"
+  },
+  "optionsResetBtn": {
+    "message": "Auf Standard zurücksetzen"
+  },
+  "optionsGlobalAppearance": {
+    "message": "Globales Erscheinungsbild"
+  },
+  "optionsSectionIdentity": {
+    "message": "1. Identität"
+  },
+  "optionsSpaceNameLabel": {
+    "message": "Name des Bereichs"
+  },
+  "optionsSpaceNamePlaceholder": {
+    "message": "z. B. PRIVAT"
+  },
+  "optionsColorLabel": {
+    "message": "Farbe"
+  },
+  "optionsCustomColorTitle": {
+    "message": "Benutzerdefinierte Farbe"
+  },
+  "optionsIconLabel": {
+    "message": "Lucide-Symbol"
+  },
+  "optionsSectionContainer": {
+    "message": "2. Firefox-Container (optional)"
+  },
+  "optionsContainerDesc": {
+    "message": "Trennt Cookies und Sitzungen (z. B. getrennte Google-/GitHub-Konten für Arbeit und Privat)."
+  },
+  "optionsContainerNone": {
+    "message": "Keiner (Standardprofil)"
+  },
+  "optionsContainerOption": {
+    "message": "Container: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsCreateContainerBtn": {
+    "message": "+ Container „$NAME$“ erstellen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsContainerUnavailable": {
+    "message": "Firefox-Container sind in diesem Kontext nicht verfügbar."
+  },
+  "optionsContainerActiveNote": {
+    "message": "Neue Tabs und zugeordnete Websites dieses Bereichs werden in diesem Container geöffnet."
+  },
+  "optionsSectionDomains": {
+    "message": "3. Zugeordnete Websites („Immer hier öffnen“)"
+  },
+  "optionsDomainsDescPrefix": {
+    "message": "URL oder Domain einfügen (z. B."
+  },
+  "optionsDomainsDescSuffix": {
+    "message": "): Jeder Tab auf dieser Website wird in diesen Bereich verschoben."
+  },
+  "optionsDomainPlaceholder": {
+    "message": "z. B. github.com oder https://figma.com/..."
+  },
+  "optionsDomainAddBtn": {
+    "message": "Hinzufügen"
+  },
+  "optionsDomainInvalid": {
+    "message": "Gib einen gültigen Domainnamen ein (z. B. github.com)."
+  },
+  "optionsEmptyDomains": {
+    "message": "Diesem Bereich sind noch keine Websites zugeordnet."
+  },
+  "optionsReassignDomainTitle": {
+    "message": "Diese Website in einen anderen Bereich verschieben"
+  },
+  "optionsRemoveDomainTitle": {
+    "message": "$DOMAIN$ entfernen",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsDeleteSpaceBtn": {
+    "message": "Diesen Bereich löschen"
+  },
+  "optionsTipsHeading": {
+    "message": "Firefox-Tipps"
+  },
+  "tip2Bold": {
+    "message": "Native vertikale Tabs:"
+  },
+  "tip2Text": {
+    "message": "aktiviere sie unter Einstellungen → Allgemein → Browser-Layout, um die horizontale Tableiste automatisch auszublenden."
+  },
+  "tip3Bold": {
+    "message": "Schnellaktionen:"
+  },
+  "tip3Text": {
+    "message": "in der Bereichsleiste Umschalt + Klick zum Verschieben des aktiven Tabs, Mittelklick für einen neuen Tab oder Rechtsklick auf einen Tab bzw. Weblink."
+  },
+  "tip4Bold": {
+    "message": "Tastaturkürzel:"
+  },
+  "tip4Middle": {
+    "message": "bis"
+  },
+  "tip4And": {
+    "message": "und"
+  },
+  "tip4Custom": {
+    "message": "(anpassbar unter"
+  },
+  "tip4Close": {
+    "message": ")."
+  },
+  "menuAlwaysOpenDomainInSpace": {
+    "message": "„$DOMAIN$“ immer in $SPACE$ öffnen",
+    "placeholders": {
+      "domain": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "iconTv": {
+    "message": "Streaming"
+  },
+  "iconFilm": {
+    "message": "Kino"
+  },
+  "iconMusic": {
+    "message": "Musik"
+  },
+  "iconGaming": {
+    "message": "Spiele"
+  },
+  "iconStudy": {
+    "message": "Studium"
+  },
+  "iconTravel": {
+    "message": "Reisen"
+  },
+  "iconHealth": {
+    "message": "Gesundheit"
+  },
+  "iconDesign": {
+    "message": "Design"
+  },
+  "iconNews": {
+    "message": "News"
+  },
+  "iconSecurity": {
+    "message": "Sicherheit"
+  },
+  "iconSocial": {
+    "message": "Social"
+  },
+  "iconChill": {
+    "message": "Pause"
+  },
+  "iconSport": {
+    "message": "Sport"
+  },
+  "iconFood": {
+    "message": "Kochen"
+  },
+  "iconPhoto": {
+    "message": "Foto"
+  },
+  "iconKeys": {
+    "message": "Passwörter"
+  },
+  "iconMonitor": {
+    "message": "Monitor"
+  },
+  "iconLaptop": {
+    "message": "Laptop"
+  },
+  "sidebarOpenOptionsTitle": {
+    "message": "Bereiche anpassen"
+  },
+  "sidebarSpacesAria": {
+    "message": "Bereiche"
+  },
+  "sidebarSpaceSwitchTitle": {
+    "message": "Klick: $SPACE$ öffnen • Umschalt+Klick: aktiven Tab hierher verschieben",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsUserChromeTitle": {
+    "message": "Schmale linke Seitenleiste (userChrome.css — Empfohlen)"
+  },
+  "optionsUserChromeDesc": {
+    "message": "Firefox erzwingt standardmäßig eine Mindestbreite und eine Kopfzeile für Erweiterungs-Seitenleisten. Füge dieses Snippet einmalig hinzu, um die 44px-Leiste links neben den nativen Tabs zu erhalten:"
+  },
+  "optionsUserChromeStep1a": {
+    "message": "Öffne"
+  },
+  "optionsUserChromeStep1b": {
+    "message": "und setze"
+  },
+  "optionsUserChromeStep1c": {
+    "message": "auf"
+  },
+  "optionsUserChromeStep2a": {
+    "message": "Öffne"
+  },
+  "optionsUserChromeStep2b": {
+    "message": "→ Profilordner → Ordner öffnen."
+  },
+  "optionsUserChromeStep3a": {
+    "message": "Erstelle einen Ordner"
+  },
+  "optionsUserChromeStep3b": {
+    "message": "und füge den Code unten ein in"
+  },
+  "optionsUserChromeStep4": {
+    "message": "Starte Firefox neu."
+  },
+  "optionsCopyCssBtn": {
+    "message": "CSS kopieren"
+  },
+  "optionsCopiedCssBtn": {
+    "message": "✓ Kopiert!"
+  },
+  "spaceDefaultShopping": {
+    "message": "EINKAUF"
+  },
+  "spaceDefaultLeisure": {
+    "message": "FREIZEIT"
+  },
+  "iconBanknote": {
+    "message": "Geldschein"
+  },
+  "iconDollar": {
+    "message": "Dollar"
+  },
+  "iconCoins": {
+    "message": "Münzen"
+  },
+  "iconBitcoin": {
+    "message": "Bitcoin"
+  },
+  "colorRed": {
+    "message": "Rot"
+  },
+  "colorYellow": {
+    "message": "Gelb"
+  },
+  "colorOrange": {
+    "message": "Orange"
+  },
+  "sidebarCompactHint": {
+    "message": "Schmale 44px-Leiste aktivieren →"
+  },
+  "optionsUserChromeBanner": {
+    "message": "Wichtig: Um die Einrichtung abzuschließen und die schmale 44px-Leiste links zu erhalten, füge diesen Code einmalig hinzu."
+  },
+  "cmdSwitchSpace5": {
+    "message": "Zu Bereich 5 wechseln"
+  },
+  "menuSpaceNewTab": {
+    "message": "Neuer Tab in $SPACE$",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "menuSpaceCloseTabs": {
+    "message": "$COUNT$ Tab(s) in $SPACE$ schließen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "space": {
+        "content": "$2"
+      }
+    }
+  },
+  "menuSpaceCustomize": {
+    "message": "Bereiche anpassen..."
+  },
+  "optionsResetConfirmBtn": {
+    "message": "Zum Bestätigen erneut klicken"
+  },
+  "optionsExportBtn": {
+    "message": "JSON exportieren"
+  },
+  "optionsImportBtn": {
+    "message": "JSON importieren"
+  },
+  "statusExported": {
+    "message": "Exportiert"
+  },
+  "statusImported": {
+    "message": "Importiert"
+  },
+  "statusImportError": {
+    "message": "Ungültige JSON-Datei"
+  },
+  "sidebarMuteSpaceTitle": {
+    "message": "$SPACE$ stummschalten",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "sidebarUnmuteSpaceTitle": {
+    "message": "Stummschaltung für $SPACE$ aufheben",
+    "placeholders": {
+      "space": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsTintLabel": {
+    "message": "Dynamische Farbtönung"
+  },
+  "tintModeNone": {
+    "message": "Keine Tönung"
+  },
+  "tintModeSubtle": {
+    "message": "Dezente Tönung"
+  },
+  "tintModeStrong": {
+    "message": "Kräftige Tönung"
+  },
+  "optionsLabelLabel": {
+    "message": "Anzeige des Bereichsnamens"
+  },
+  "labelModeNone": {
+    "message": "Kein Name"
+  },
+  "labelModeDynamic": {
+    "message": "Dynamisch"
+  },
+  "labelModeAll": {
+    "message": "Name"
+  },
+  "optionsBadgeLabel": {
+    "message": "Anzeige des Tab-Zählers"
+  },
+  "badgeModeNone": {
+    "message": "Kein Zähler"
+  },
+  "badgeModeDynamic": {
+    "message": "Dynamisch"
+  },
+  "badgeModeAll": {
+    "message": "Zähler"
+  }
+}
