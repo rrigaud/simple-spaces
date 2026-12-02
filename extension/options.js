@@ -384,7 +384,7 @@ function render() {
 }
 
 function buildUserChromeSnippet() {
-  const rawId = (browser.runtime && browser.runtime.id) ? browser.runtime.id : "simple-spaces@local.dev";
+  const rawId = (browser.runtime && browser.runtime.id) ? browser.runtime.id : "simple-spaces@rrigaud.github.io";
   const sidebarCmd = `${rawId.replace(/[^a-zA-Z0-9_-]/g, "_")}-sidebar-action`;
   return [
     "/* Simple Spaces — 44px thin left sidebar */",
