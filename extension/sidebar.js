@@ -1,4 +1,5 @@
 const SVG_NS = "http://www.w3.org/2000/svg";
+const SPACE_DRAG_MIME = "application/x-simple-spaces-id";
 const MENU_SPACE_NEW_TAB = "vss-space-new-tab";
 const MENU_SPACE_CLOSE_TABS = "vss-space-close-tabs";
 const MENU_SPACE_SEP = "vss-space-sep";
@@ -7,6 +8,7 @@ const MENU_SPACE_CUSTOMIZE = "vss-space-customize";
 let currentWindowId = null;
 let latestState = null;
 let contextMenuSpaceId = null;
+let draggedSpaceId = null;
 
 function extractDroppedUrl(dataTransfer) {
   if (!dataTransfer) return null;
@@ -141,6 +143,7 @@ function renderRail(state) {
 
     const item = document.createElement("div");
     item.className = "rail-space-item" + (isActive ? " is-active" : "");
+    item.draggable = state.spaces.length > 1;
     item.dataset.spaceId = space.id;
     item.style.setProperty("--space-color", space.color);
 
@@ -153,10 +156,17 @@ function renderRail(state) {
       item.style.background = VSSIcons.hexToRgba(space.color, 0.16);
     }
 
-    const trigger = document.createElement("button");
-    trigger.type = "button";
+    const trigger = document.createElement("span");
+    trigger.setAttribute("role", "button");
+    trigger.tabIndex = 0;
     trigger.className = "rail-space-trigger";
     trigger.setAttribute("aria-label", space.name);
+    trigger.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        item.click();
+      }
+    });
 
     const left = document.createElement("div");
     left.className = "rail-space-left";
@@ -244,9 +254,31 @@ function renderRail(state) {
       });
     });
 
+    const isSpaceDrag = (dataTransfer) =>
+      Boolean(draggedSpaceId || (dataTransfer && Array.from(dataTransfer.types || []).includes(SPACE_DRAG_MIME)));
+
+    const clearDropIndicators = () => {
+      item.classList.remove("is-drop-target", "is-drop-before", "is-drop-after");
+    };
+
+    item.addEventListener("dragstart", (event) => {
+      if (event.target && event.target.closest && event.target.closest(".rail-mute-btn")) {
+        event.preventDefault();
+        return;
+      }
+      draggedSpaceId = space.id;
+      item.classList.add("is-dragging");
+      if (event.dataTransfer) {
+        event.dataTransfer.effectAllowed = "move";
+        event.dataTransfer.setData(SPACE_DRAG_MIME, space.id);
+      }
+    });
+
     item.addEventListener("dragenter", (event) => {
       event.preventDefault();
-      item.classList.add("is-drop-target");
+      if (!isSpaceDrag(event.dataTransfer)) {
+        item.classList.add("is-drop-target");
+      }
     });
 
     item.addEventListener("dragover", (event) => {
@@ -254,18 +286,55 @@ function renderRail(state) {
       if (event.dataTransfer) {
         event.dataTransfer.dropEffect = "move";
       }
+      if (isSpaceDrag(event.dataTransfer)) {
+        item.classList.remove("is-drop-target");
+        if (draggedSpaceId === space.id) {
+          item.classList.remove("is-drop-before", "is-drop-after");
+          return;
+        }
+        const rect = item.getBoundingClientRect();
+        const dropBefore = event.clientY < rect.top + rect.height / 2;
+        item.classList.toggle("is-drop-before", dropBefore);
+        item.classList.toggle("is-drop-after", !dropBefore);
+        return;
+      }
       item.classList.add("is-drop-target");
     });
 
     item.addEventListener("dragleave", (event) => {
       if (!item.contains(event.relatedTarget)) {
-        item.classList.remove("is-drop-target");
+        clearDropIndicators();
       }
     });
 
     item.addEventListener("drop", async (event) => {
       event.preventDefault();
-      item.classList.remove("is-drop-target");
+      const dropBefore = item.classList.contains("is-drop-before");
+      clearDropIndicators();
+
+      if (isSpaceDrag(event.dataTransfer)) {
+        const sourceId = draggedSpaceId || (event.dataTransfer && event.dataTransfer.getData(SPACE_DRAG_MIME));
+        draggedSpaceId = null;
+        if (!sourceId || sourceId === space.id) return;
+
+        const orderedIds = state.spaces.map((s) => s.id);
+        const fromIndex = orderedIds.indexOf(sourceId);
+        const toIndex = orderedIds.indexOf(space.id);
+        if (fromIndex < 0 || toIndex < 0) return;
+
+        let insertIndex = dropBefore ? toIndex : toIndex + 1;
+        if (fromIndex < insertIndex) insertIndex -= 1;
+        if (fromIndex === insertIndex) return;
+
+        orderedIds.splice(fromIndex, 1);
+        orderedIds.splice(insertIndex, 0, sourceId);
+        await browser.runtime.sendMessage({
+          type: "reorderSpaces",
+          orderedIds
+        });
+        return;
+      }
+
       const url = extractDroppedUrl(event.dataTransfer);
       if (!url) return;
       await browser.runtime.sendMessage({
@@ -274,6 +343,13 @@ function renderRail(state) {
         spaceId: space.id,
         url
       });
+    });
+
+    item.addEventListener("dragend", () => {
+      draggedSpaceId = null;
+      for (const node of container.querySelectorAll(".rail-space-item")) {
+        node.classList.remove("is-dragging", "is-drop-target", "is-drop-before", "is-drop-after");
+      }
     });
 
     container.appendChild(item);

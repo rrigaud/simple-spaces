@@ -734,6 +734,31 @@ async function buildSidebarState(windowId) {
   };
 }
 
+async function reorderSpaces(orderedIds) {
+  await ensureInitialized();
+  if (!Array.isArray(orderedIds) || orderedIds.length === 0) return;
+
+  const byId = new Map(runtimeState.spaces.map((s) => [s.id, s]));
+  const reordered = [];
+  const seen = new Set();
+
+  for (const id of orderedIds) {
+    if (typeof id === "string" && byId.has(id) && !seen.has(id)) {
+      reordered.push(byId.get(id));
+      seen.add(id);
+    }
+  }
+  for (const space of runtimeState.spaces) {
+    if (!seen.has(space.id)) {
+      reordered.push(space);
+    }
+  }
+
+  runtimeState.spaces = await VSSStore.saveSpaces(reordered);
+  await rebuildContextMenus();
+  await syncAllWindows();
+}
+
 async function handleConfigUpdated(payload) {
   await ensureInitialized();
   if (payload.spaces) {
@@ -1057,6 +1082,8 @@ browser.runtime.onMessage.addListener((message) => {
       });
     case "dropUrlOnSpace":
       return handleDropUrlOnSpace(message.windowId, message.spaceId, message.url);
+    case "reorderSpaces":
+      return reorderSpaces(message.orderedIds);
     case "setDomainRule":
       return (async () => {
         await setDomainRule(message.domain, message.spaceId);

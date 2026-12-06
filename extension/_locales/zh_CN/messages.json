@@ -3,7 +3,7 @@
     "message": "Simple Spaces"
   },
   "extensionDescription": {
-    "message": "专为 Firefox 原生垂直标签页打造的轻量 Arc 风格工作区。"
+    "message": "专为 Firefox 原生垂直标签页打造的简洁、克制且具沉浸感的工作区，支持动态主题色调。"
   },
   "cmdOpenSwitcher": {
     "message": "显示 / 隐藏工作区侧边栏"

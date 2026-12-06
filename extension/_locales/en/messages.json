@@ -3,7 +3,7 @@
     "message": "Simple Spaces"
   },
   "extensionDescription": {
-    "message": "Lightweight Arc-style workspaces for Firefox's native vertical tabs."
+    "message": "Simple, discreet, yet immersive workspaces for Firefox’s native vertical tabs, with dynamic theme tinting."
   },
   "cmdOpenSwitcher": {
     "message": "Toggle workspace sidebar"

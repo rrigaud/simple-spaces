@@ -7,6 +7,7 @@ let draggedSpaceId = null;
 let resetConfirmTimer = null;
 let saveTimer = null;
 let persistQueue = Promise.resolve();
+let isSelfPersisting = false;
 
 function getSelectedSpace() {
   return spaces.find((s) => s.id === selectedSpaceId) || spaces[0];
@@ -40,12 +41,19 @@ function persistAll() {
     await VSSStore.saveSettings(sanitizedSettings);
     await VSSStore.saveDomainRules(sanitizedRules, sanitizedSpaces);
 
-    await browser.runtime.sendMessage({
-      type: "configUpdated",
-      spaces: sanitizedSpaces,
-      settings: sanitizedSettings,
-      domainRules: sanitizedRules
-    });
+    isSelfPersisting = true;
+    try {
+      await browser.runtime.sendMessage({
+        type: "configUpdated",
+        spaces: sanitizedSpaces,
+        settings: sanitizedSettings,
+        domainRules: sanitizedRules
+      });
+    } finally {
+      setTimeout(() => {
+        isSelfPersisting = false;
+      }, 150);
+    }
     setStatus(VSSI18n.t("statusSaved"));
   });
   return persistQueue;
@@ -84,39 +92,65 @@ function renderSpacesList() {
     });
 
     item.addEventListener("dragover", (event) => {
-      if (!draggedSpaceId || draggedSpaceId === space.id) return;
+      if (!draggedSpaceId || draggedSpaceId === space.id) {
+        item.classList.remove("is-drop-before", "is-drop-after");
+        return;
+      }
       event.preventDefault();
       if (event.dataTransfer) {
         event.dataTransfer.dropEffect = "move";
       }
-      item.classList.add("is-drag-over");
+      const rect = item.getBoundingClientRect();
+      const dropBefore = event.clientY < rect.top + rect.height / 2;
+      item.classList.toggle("is-drop-before", dropBefore);
+      item.classList.toggle("is-drop-after", !dropBefore);
     });
 
-    item.addEventListener("dragleave", () => {
-      item.classList.remove("is-drag-over");
+    item.addEventListener("dragleave", (event) => {
+      if (!item.contains(event.relatedTarget)) {
+        item.classList.remove("is-drop-before", "is-drop-after");
+      }
     });
 
     item.addEventListener("drop", async (event) => {
       event.preventDefault();
-      item.classList.remove("is-drag-over");
+      const dropBefore = item.classList.contains("is-drop-before");
+      item.classList.remove("is-drop-before", "is-drop-after");
       if (!draggedSpaceId || draggedSpaceId === space.id) return;
+
       const fromIndex = spaces.findIndex((s) => s.id === draggedSpaceId);
       const toIndex = spaces.findIndex((s) => s.id === space.id);
-      if (fromIndex < 0 || toIndex < 0) return;
-      const [moved] = spaces.splice(fromIndex, 1);
-      spaces.splice(toIndex, 0, moved);
       draggedSpaceId = null;
+      if (fromIndex < 0 || toIndex < 0) return;
+
+      let insertIndex = dropBefore ? toIndex : toIndex + 1;
+      if (fromIndex < insertIndex) insertIndex -= 1;
+      if (fromIndex === insertIndex) return;
+
+      const [moved] = spaces.splice(fromIndex, 1);
+      spaces.splice(insertIndex, 0, moved);
       render();
       await persistAll();
     });
 
     item.addEventListener("dragend", () => {
       draggedSpaceId = null;
-      item.classList.remove("is-dragging", "is-drag-over");
+      for (const node of listEl.querySelectorAll(".space-item")) {
+        node.classList.remove("is-dragging", "is-drop-before", "is-drop-after");
+      }
     });
 
-    const selectBtn = document.createElement("button");
-    selectBtn.type = "button";
+    if (spaces.length > 1) {
+      const grip = document.createElement("span");
+      grip.className = "space-grip";
+      grip.textContent = "⋮⋮";
+      grip.setAttribute("aria-hidden", "true");
+      item.appendChild(grip);
+    }
+
+    const selectBtn = document.createElement("div");
+    selectBtn.setAttribute("role", "button");
+    selectBtn.tabIndex = 0;
     selectBtn.className = "space-select-btn";
     selectBtn.appendChild(VSSIcons.createSvgElement(space.icon, 16, space.color));
     const label = document.createElement("span");
@@ -125,6 +159,13 @@ function renderSpacesList() {
     selectBtn.addEventListener("click", () => {
       selectedSpaceId = space.id;
       render();
+    });
+    selectBtn.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        selectedSpaceId = space.id;
+        render();
+      }
     });
 
     const reorder = document.createElement("div");
@@ -623,6 +664,22 @@ async function initOptions() {
     selectedSpaceId = spaces[0].id;
     render();
     await persistAll();
+  });
+
+  browser.runtime.onMessage.addListener(async (message) => {
+    if (!message || message.type !== "stateChanged" || isSelfPersisting || saveTimer) return;
+    if (document.activeElement && (document.activeElement.id === "spaceNameInput" || document.activeElement.id === "domainInput")) {
+      return;
+    }
+    const loaded = await VSSStore.loadState();
+    spaces = loaded.spaces;
+    settings = loaded.settings;
+    domainRules = loaded.domainRules;
+    if (!spaces.some((s) => s.id === selectedSpaceId)) {
+      selectedSpaceId = spaces[0].id;
+    }
+    syncAllSegmentedGroups();
+    render();
   });
 
   render();

@@ -3,7 +3,7 @@
     "message": "Simple Spaces"
   },
   "extensionDescription": {
-    "message": "Workspaces légers façon Arc pour les onglets verticaux natifs de Firefox."
+    "message": "Des espaces de travail simples, discrets mais immersifs pour les onglets verticaux natifs de Firefox, avec teintes dynamiques sur le thème."
   },
   "cmdOpenSwitcher": {
     "message": "Afficher / masquer la barre d'espaces"
