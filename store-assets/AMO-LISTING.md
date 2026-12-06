@@ -7,7 +7,7 @@
 ## Metadata & URLs
 
 - **Add-on ID**: `simple-spaces@rrigaud.github.io`
-- **Target Version**: `1.0.0` (bump from `0.9.0` right before public upload)
+- **Target Version**: `1.0.1`
 - **Supported Platform**: Firefox (Desktop) — `strict_min_version: 142.0`
 - **Categories (suggested)**: `Tabs`, `Appearance`
 - **Homepage URL**: `https://github.com/rrigaud/simple-spaces`
