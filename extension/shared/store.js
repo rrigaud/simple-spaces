@@ -108,7 +108,8 @@ window.VSSStore = (() => {
       "domainRules",
       "activeSpaceByWindow",
       "lastActiveSpaceId",
-      "tabSpaces"
+      "tabSpaces",
+      "lastActiveTabByWindowSpace"
     ]);
     const spaces = sanitizeSpaces(stored.spaces);
     const validIds = new Set(spaces.map((s) => s.id));
@@ -122,7 +123,8 @@ window.VSSStore = (() => {
       domainRules: sanitizeDomainRules(stored.domainRules, validIds),
       activeSpaceByWindow: stored.activeSpaceByWindow || {},
       lastActiveSpaceId: fallbackSpaceId,
-      tabSpaces: stored.tabSpaces || {}
+      tabSpaces: stored.tabSpaces || {},
+      lastActiveTabByWindowSpace: stored.lastActiveTabByWindowSpace || {}
     };
   }
 

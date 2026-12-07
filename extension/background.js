@@ -51,6 +51,7 @@ async function initialize() {
   runtimeState.activeSpaceByWindow = loaded.activeSpaceByWindow;
   runtimeState.lastActiveSpaceId = loaded.lastActiveSpaceId;
   runtimeState.tabSpaces = loaded.tabSpaces;
+  runtimeState.lastActiveTabByWindowSpace = loaded.lastActiveTabByWindowSpace || {};
   runtimeState.initialized = true;
 
   await rebuildContextMenus();
@@ -75,7 +76,8 @@ async function persistWindowState() {
   await browser.storage.local.set({
     activeSpaceByWindow: runtimeState.activeSpaceByWindow,
     lastActiveSpaceId: runtimeState.lastActiveSpaceId,
-    tabSpaces: runtimeState.tabSpaces
+    tabSpaces: runtimeState.tabSpaces,
+    lastActiveTabByWindowSpace: runtimeState.lastActiveTabByWindowSpace
   });
 }
 
@@ -306,7 +308,13 @@ async function switchSpaceUnlocked(windowId, validTargetId) {
   if (targetTabs.length > 0) {
     await showTabsSafely(targetTabs.map((t) => t.id));
     const rememberedId = runtimeState.lastActiveTabByWindowSpace[`${windowId}:${validTargetId}`];
-    const tabToActivate = targetTabs.find((t) => t.id === rememberedId) || targetTabs[targetTabs.length - 1];
+    let tabToActivate = targetTabs.find((t) => t.id === rememberedId);
+    if (!tabToActivate) {
+      tabToActivate = targetTabs.reduce((latest, candidate) =>
+        (candidate.lastAccessed || 0) >= (latest.lastAccessed || 0) ? candidate : latest
+      );
+    }
+    runtimeState.lastActiveTabByWindowSpace[`${windowId}:${validTargetId}`] = tabToActivate.id;
     await browser.tabs.update(tabToActivate.id, { active: true });
   } else {
     const created = await createTabWithSpace({ windowId, active: true }, validTargetId);
@@ -835,6 +843,12 @@ browser.windows.onCreated.addListener(async (win) => {
 browser.windows.onRemoved.addListener(async (windowId) => {
   await ensureInitialized();
   delete runtimeState.activeSpaceByWindow[windowId];
+  const prefix = `${windowId}:`;
+  for (const key of Object.keys(runtimeState.lastActiveTabByWindowSpace)) {
+    if (key.startsWith(prefix)) {
+      delete runtimeState.lastActiveTabByWindowSpace[key];
+    }
+  }
   runtimeState.windowLocks.delete(windowId);
   await persistWindowState();
 });
@@ -884,6 +898,8 @@ browser.tabs.onActivated.addListener(async ({ tabId, windowId }) => {
 
   if (tabSpaceId !== activeSpaceId) {
     await switchSpace(windowId, tabSpaceId);
+  } else {
+    await persistWindowState();
   }
 });
 
@@ -946,6 +962,11 @@ browser.tabs.onRemoved.addListener(async (tabId, removeInfo) => {
   runtimeState.manuallyPlacedTabs.delete(tabId);
   runtimeState.extensionMutedTabs.delete(tabId);
   runtimeState.tabLastRoutedDomain.delete(tabId);
+  for (const [key, activeId] of Object.entries(runtimeState.lastActiveTabByWindowSpace)) {
+    if (activeId === tabId) {
+      delete runtimeState.lastActiveTabByWindowSpace[key];
+    }
+  }
   if (!removeInfo.isWindowClosing) {
     await persistWindowState();
     await updateWindowAppearance(removeInfo.windowId);
