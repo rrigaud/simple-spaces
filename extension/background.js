@@ -25,8 +25,15 @@ const runtimeState = {
   manuallyPlacedTabs: new Set(),
   extensionMutedTabs: new Set(),
   tabLastRoutedDomain: new Map(),
-  windowLocks: new Map()
+  windowLocks: new Map(),
+  configLock: Promise.resolve()
 };
+
+function withConfigLock(fn) {
+  const next = runtimeState.configLock.then(fn, fn);
+  runtimeState.configLock = next;
+  return next;
+}
 
 function withWindowLock(windowId, fn) {
   const prev = runtimeState.windowLocks.get(windowId) || Promise.resolve();
@@ -746,68 +753,72 @@ async function reorderSpaces(orderedIds) {
   await ensureInitialized();
   if (!Array.isArray(orderedIds) || orderedIds.length === 0) return;
 
-  const byId = new Map(runtimeState.spaces.map((s) => [s.id, s]));
-  const reordered = [];
-  const seen = new Set();
+  return withConfigLock(async () => {
+    const byId = new Map(runtimeState.spaces.map((s) => [s.id, s]));
+    const reordered = [];
+    const seen = new Set();
 
-  for (const id of orderedIds) {
-    if (typeof id === "string" && byId.has(id) && !seen.has(id)) {
-      reordered.push(byId.get(id));
-      seen.add(id);
+    for (const id of orderedIds) {
+      if (typeof id === "string" && byId.has(id) && !seen.has(id)) {
+        reordered.push(byId.get(id));
+        seen.add(id);
+      }
     }
-  }
-  for (const space of runtimeState.spaces) {
-    if (!seen.has(space.id)) {
-      reordered.push(space);
+    for (const space of runtimeState.spaces) {
+      if (!seen.has(space.id)) {
+        reordered.push(space);
+      }
     }
-  }
 
-  runtimeState.spaces = await VSSStore.saveSpaces(reordered);
-  await rebuildContextMenus();
-  await syncAllWindows();
+    runtimeState.spaces = await VSSStore.saveSpaces(reordered);
+    await rebuildContextMenus();
+    await syncAllWindows();
+  });
 }
 
 async function handleConfigUpdated(payload) {
   await ensureInitialized();
-  if (payload.spaces) {
-    runtimeState.spaces = VSSStore.sanitizeSpaces(payload.spaces);
-  }
-  if (payload.settings) {
-    runtimeState.settings = VSSStore.sanitizeSettings(payload.settings);
-  }
-  const validIds = new Set(runtimeState.spaces.map((s) => s.id));
-  if (payload.domainRules) {
-    runtimeState.domainRules = VSSStore.sanitizeDomainRules(payload.domainRules, validIds);
-  } else {
-    runtimeState.domainRules = VSSStore.sanitizeDomainRules(runtimeState.domainRules, validIds);
-    await VSSStore.saveDomainRules(runtimeState.domainRules, runtimeState.spaces);
-  }
+  return withConfigLock(async () => {
+    if (payload.spaces) {
+      runtimeState.spaces = VSSStore.sanitizeSpaces(payload.spaces);
+    }
+    if (payload.settings) {
+      runtimeState.settings = VSSStore.sanitizeSettings(payload.settings);
+    }
+    const validIds = new Set(runtimeState.spaces.map((s) => s.id));
+    if (payload.domainRules) {
+      runtimeState.domainRules = VSSStore.sanitizeDomainRules(payload.domainRules, validIds);
+    } else {
+      runtimeState.domainRules = VSSStore.sanitizeDomainRules(runtimeState.domainRules, validIds);
+      await VSSStore.saveDomainRules(runtimeState.domainRules, runtimeState.spaces);
+    }
 
-  const fallbackId = runtimeState.spaces[0].id;
-  for (const [tabIdStr, spaceId] of Object.entries(runtimeState.tabSpaces)) {
-    if (!validIds.has(spaceId)) {
-      const tabId = Number(tabIdStr);
-      runtimeState.tabSpaces[tabId] = fallbackId;
-      try {
-        await browser.sessions.setTabValue(tabId, SESSION_SPACE_KEY, fallbackId);
-      } catch (_) {
-        // Ignore closed tabs.
+    const fallbackId = runtimeState.spaces[0].id;
+    for (const [tabIdStr, spaceId] of Object.entries(runtimeState.tabSpaces)) {
+      if (!validIds.has(spaceId)) {
+        const tabId = Number(tabIdStr);
+        runtimeState.tabSpaces[tabId] = fallbackId;
+        try {
+          await browser.sessions.setTabValue(tabId, SESSION_SPACE_KEY, fallbackId);
+        } catch (_) {
+          // Ignore closed tabs.
+        }
       }
     }
-  }
 
-  for (const [winId, spaceId] of Object.entries(runtimeState.activeSpaceByWindow)) {
-    if (!validIds.has(spaceId)) {
-      runtimeState.activeSpaceByWindow[winId] = fallbackId;
+    for (const [winId, spaceId] of Object.entries(runtimeState.activeSpaceByWindow)) {
+      if (!validIds.has(spaceId)) {
+        runtimeState.activeSpaceByWindow[winId] = fallbackId;
+      }
     }
-  }
-  if (!validIds.has(runtimeState.lastActiveSpaceId)) {
-    runtimeState.lastActiveSpaceId = fallbackId;
-  }
+    if (!validIds.has(runtimeState.lastActiveSpaceId)) {
+      runtimeState.lastActiveSpaceId = fallbackId;
+    }
 
-  await persistWindowState();
-  await rebuildContextMenus();
-  await syncAllWindows();
+    await persistWindowState();
+    await rebuildContextMenus();
+    await syncAllWindows();
+  });
 }
 
 browser.runtime.onInstalled.addListener(async (details) => {

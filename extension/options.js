@@ -7,7 +7,9 @@ let draggedSpaceId = null;
 let resetConfirmTimer = null;
 let saveTimer = null;
 let persistQueue = Promise.resolve();
+let persistVersion = 0;
 let isSelfPersisting = false;
+let selfPersistToken = 0;
 
 function getSelectedSpace() {
   return spaces.find((s) => s.id === selectedSpaceId) || spaces[0];
@@ -30,7 +32,11 @@ async function refreshContainers() {
 }
 
 function persistAll() {
+  const myVersion = ++persistVersion;
   persistQueue = persistQueue.then(async () => {
+    if (myVersion !== persistVersion) {
+      return;
+    }
     setStatus(VSSI18n.t("statusSaving"));
     const sanitizedSpaces = VSSStore.sanitizeSpaces(spaces);
     const sanitizedSettings = VSSStore.sanitizeSettings(settings);
@@ -41,6 +47,7 @@ function persistAll() {
     await VSSStore.saveSettings(sanitizedSettings);
     await VSSStore.saveDomainRules(sanitizedRules, sanitizedSpaces);
 
+    const token = ++selfPersistToken;
     isSelfPersisting = true;
     try {
       await browser.runtime.sendMessage({
@@ -51,10 +58,17 @@ function persistAll() {
       });
     } finally {
       setTimeout(() => {
-        isSelfPersisting = false;
-      }, 150);
+        if (selfPersistToken === token) {
+          isSelfPersisting = false;
+        }
+      }, 250);
     }
-    setStatus(VSSI18n.t("statusSaved"));
+
+    if (myVersion === persistVersion) {
+      setStatus(VSSI18n.t("statusSaved"));
+    }
+  }).catch((err) => {
+    console.warn("Simple Spaces persist failed:", err);
   });
   return persistQueue;
 }
@@ -63,6 +77,7 @@ function schedulePersist() {
   setStatus(VSSI18n.t("statusEditing"));
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
+    saveTimer = null;
     persistAll();
   }, 180);
 }

@@ -9,6 +9,7 @@ let currentWindowId = null;
 let latestState = null;
 let contextMenuSpaceId = null;
 let draggedSpaceId = null;
+let refreshSeq = 0;
 
 function extractDroppedUrl(dataTransfer) {
   if (!dataTransfer) return null;
@@ -357,6 +358,7 @@ function renderRail(state) {
 }
 
 async function refreshSidebar() {
+  const seq = ++refreshSeq;
   if (!currentWindowId) {
     const win = await browser.windows.getCurrent();
     currentWindowId = win.id;
@@ -365,6 +367,7 @@ async function refreshSidebar() {
     type: "getSidebarState",
     windowId: currentWindowId
   });
+  if (seq !== refreshSeq) return;
   if (state) {
     renderRail(state);
   }
